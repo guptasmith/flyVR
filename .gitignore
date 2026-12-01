@@ -1,0 +1,22 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Large trained models (>100 MB GitHub limit) & debug videos
+models/*.pkl
+*.pkl
+*.joblib
+fictrac-dbg-*.avi
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*~
+#*#
+.#*

@@ -1,0 +1,226 @@
+fly_dir,odor,state_name,bout_length,group_id
+fly362,ACV,Downwind Biased,3.3266666666664775,ACV.Downwind Biased
+fly362,ACV,Unbiased,2.6295607235140626,ACV.Unbiased
+fly362,ACV,Upwind Biased,6.972814888666935,ACV.Upwind Biased
+fly362,Air,Downwind Biased,3.7349999999997876,Air.Downwind Biased
+fly362,Air,Unbiased,2.8856452726016304,Air.Unbiased
+fly362,Air,Upwind Biased,4.316506410256165,Air.Upwind Biased
+fly362,BEN,Downwind Biased,4.499561403508516,BEN.Downwind Biased
+fly362,BEN,Unbiased,3.392990867579716,BEN.Unbiased
+fly362,BEN,Upwind Biased,2.4133333333331963,BEN.Upwind Biased
+fly363,ACV,Downwind Biased,4.199999999999761,ACV.Downwind Biased
+fly363,ACV,Unbiased,1.648916408668637,ACV.Unbiased
+fly363,ACV,Upwind Biased,19.57507122507011,ACV.Upwind Biased
+fly363,Air,Downwind Biased,3.6413273001506226,Air.Downwind Biased
+fly363,Air,Unbiased,4.277677595628172,Air.Unbiased
+fly363,Air,Upwind Biased,3.3930526315787546,Air.Upwind Biased
+fly363,BEN,Downwind Biased,8.807915273132163,BEN.Downwind Biased
+fly363,BEN,Unbiased,3.3458030669893173,BEN.Unbiased
+fly363,BEN,Upwind Biased,2.211904761904636,BEN.Upwind Biased
+fly364,ACV,Downwind Biased,2.6999999999998465,ACV.Downwind Biased
+fly364,ACV,Unbiased,2.773434410019618,ACV.Unbiased
+fly364,ACV,Upwind Biased,12.281966001477498,ACV.Upwind Biased
+fly364,Air,Downwind Biased,3.4827380952378975,Air.Downwind Biased
+fly364,Air,Unbiased,3.6534777898156103,Air.Unbiased
+fly364,Air,Upwind Biased,4.622236842105,Air.Upwind Biased
+fly364,BEN,Downwind Biased,6.176993464051936,BEN.Downwind Biased
+fly364,BEN,Unbiased,4.131538147694584,BEN.Unbiased
+fly364,BEN,Upwind Biased,2.498295454545312,BEN.Upwind Biased
+fly365,ACV,Downwind Biased,2.483030303030162,ACV.Downwind Biased
+fly365,ACV,Unbiased,2.822971602433917,ACV.Unbiased
+fly365,ACV,Upwind Biased,6.98573421695112,ACV.Upwind Biased
+fly365,Air,Downwind Biased,3.4782142857140883,Air.Downwind Biased
+fly365,Air,Unbiased,2.858251860498889,Air.Unbiased
+fly365,Air,Upwind Biased,3.588457446808307,Air.Upwind Biased
+fly365,BEN,Downwind Biased,6.285681818181461,BEN.Downwind Biased
+fly365,BEN,Unbiased,3.515929824561204,BEN.Unbiased
+fly365,BEN,Upwind Biased,2.4027499999998634,BEN.Upwind Biased
+fly366,ACV,Downwind Biased,2.4083333333331964,ACV.Downwind Biased
+fly366,ACV,Unbiased,2.313717532467401,ACV.Unbiased
+fly366,ACV,Upwind Biased,9.828676470587677,ACV.Upwind Biased
+fly366,Air,Downwind Biased,4.241085271317589,Air.Downwind Biased
+fly366,Air,Unbiased,3.8594736842103066,Air.Unbiased
+fly366,Air,Upwind Biased,2.8792207792206157,Air.Upwind Biased
+fly366,BEN,Downwind Biased,6.49812834224562,BEN.Downwind Biased
+fly366,BEN,Unbiased,3.2109523809521985,BEN.Unbiased
+fly366,BEN,Upwind Biased,2.91771428571412,BEN.Upwind Biased
+fly368,ACV,Downwind Biased,2.8333333333331723,ACV.Downwind Biased
+fly368,ACV,Unbiased,2.806451612903066,ACV.Unbiased
+fly368,ACV,Upwind Biased,14.574395161289495,ACV.Upwind Biased
+fly368,Air,Downwind Biased,4.041666666666437,Air.Downwind Biased
+fly368,Air,Unbiased,2.896294390118209,Air.Unbiased
+fly368,Air,Upwind Biased,3.9725824175821915,Air.Upwind Biased
+fly368,BEN,Downwind Biased,6.937163120566982,BEN.Downwind Biased
+fly368,BEN,Unbiased,3.8611111111108913,BEN.Unbiased
+fly368,BEN,Upwind Biased,2.9624999999998316,BEN.Upwind Biased
+fly370,ACV,Downwind Biased,2.066666666666549,ACV.Downwind Biased
+fly370,ACV,Unbiased,1.7894444444443427,ACV.Unbiased
+fly370,ACV,Upwind Biased,8.758651026392464,ACV.Upwind Biased
+fly370,Air,Downwind Biased,3.6449999999997926,Air.Downwind Biased
+fly370,Air,Unbiased,3.415151515151321,Air.Unbiased
+fly370,Air,Upwind Biased,4.577272727272467,Air.Upwind Biased
+fly370,BEN,Downwind Biased,5.385960960960655,BEN.Downwind Biased
+fly370,BEN,Unbiased,3.3758333333331416,BEN.Unbiased
+fly370,BEN,Upwind Biased,2.9805555555553864,BEN.Upwind Biased
+fly374,ACV,Downwind Biased,1.8563636363635307,ACV.Downwind Biased
+fly374,ACV,Unbiased,2.0235887096773046,ACV.Unbiased
+fly374,ACV,Upwind Biased,6.725369458127696,ACV.Upwind Biased
+fly374,Air,Downwind Biased,4.252083333333092,Air.Downwind Biased
+fly374,Air,Unbiased,3.9308282699070363,Air.Unbiased
+fly374,Air,Upwind Biased,3.1555555555553765,Air.Upwind Biased
+fly374,BEN,Downwind Biased,9.204385964911758,BEN.Downwind Biased
+fly374,BEN,Unbiased,3.4986522911049223,BEN.Unbiased
+fly374,BEN,Upwind Biased,2.042857142857027,BEN.Upwind Biased
+fly375,ACV,Downwind Biased,2.8249999999998394,ACV.Downwind Biased
+fly375,ACV,Unbiased,2.6024561403507294,ACV.Unbiased
+fly375,ACV,Upwind Biased,7.009890109889712,ACV.Upwind Biased
+fly375,Air,Downwind Biased,3.1695970695968896,Air.Downwind Biased
+fly375,Air,Unbiased,2.635838779956277,Air.Unbiased
+fly375,Air,Upwind Biased,4.7678378378375665,Air.Upwind Biased
+fly375,BEN,Downwind Biased,6.431181181180815,BEN.Downwind Biased
+fly375,BEN,Unbiased,3.8552334152331964,BEN.Unbiased
+fly375,BEN,Upwind Biased,2.1555555555554333,BEN.Upwind Biased
+fly376,ACV,Downwind Biased,2.7328571428569877,ACV.Downwind Biased
+fly376,ACV,Unbiased,2.545952525867171,ACV.Unbiased
+fly376,ACV,Upwind Biased,8.178542510120993,ACV.Upwind Biased
+fly376,Air,Downwind Biased,3.221898496240418,Air.Downwind Biased
+fly376,Air,Unbiased,2.4650252525251126,Air.Unbiased
+fly376,Air,Upwind Biased,3.586829268292479,Air.Upwind Biased
+fly376,BEN,Downwind Biased,7.444344262294659,BEN.Downwind Biased
+fly376,BEN,Unbiased,3.2195348837207476,BEN.Unbiased
+fly376,BEN,Upwind Biased,2.655555555555405,BEN.Upwind Biased
+fly377,ACV,Downwind Biased,1.8071428571427544,ACV.Downwind Biased
+fly377,ACV,Unbiased,2.214705882352815,ACV.Unbiased
+fly377,ACV,Upwind Biased,14.64659468438455,ACV.Upwind Biased
+fly377,Air,Downwind Biased,3.6636363636361553,Air.Downwind Biased
+fly377,Air,Unbiased,4.679599578503423,Air.Unbiased
+fly377,Air,Upwind Biased,2.8812698412696776,Air.Upwind Biased
+fly377,BEN,Downwind Biased,7.836896243291147,BEN.Downwind Biased
+fly377,BEN,Unbiased,2.3636775362317497,BEN.Unbiased
+fly377,BEN,Upwind Biased,2.306666666666535,BEN.Upwind Biased
+fly380,ACV,Downwind Biased,3.0435064935063205,ACV.Downwind Biased
+fly380,ACV,Unbiased,3.262580185316992,ACV.Unbiased
+fly380,ACV,Upwind Biased,5.791308937367722,ACV.Upwind Biased
+fly380,Air,Downwind Biased,3.404038461538268,Air.Downwind Biased
+fly380,Air,Unbiased,3.285363247863061,Air.Unbiased
+fly380,Air,Upwind Biased,3.9005952380950166,Air.Upwind Biased
+fly380,BEN,Downwind Biased,5.805882352940847,BEN.Downwind Biased
+fly380,BEN,Unbiased,3.3594343891400804,BEN.Unbiased
+fly380,BEN,Upwind Biased,2.0490196078430207,BEN.Upwind Biased
+fly381,ACV,Downwind Biased,2.6299999999998507,ACV.Downwind Biased
+fly381,ACV,Unbiased,1.7823289315725277,ACV.Unbiased
+fly381,ACV,Upwind Biased,7.569468313640816,ACV.Upwind Biased
+fly381,Air,Downwind Biased,4.592247744052241,Air.Downwind Biased
+fly381,Air,Unbiased,3.6094988344986296,Air.Unbiased
+fly381,Air,Upwind Biased,1.9557894736840993,Air.Upwind Biased
+fly381,BEN,Downwind Biased,8.364999999999524,BEN.Downwind Biased
+fly381,BEN,Unbiased,3.838966365873449,BEN.Unbiased
+fly381,BEN,Upwind Biased,1.899999999999892,BEN.Upwind Biased
+fly383,ACV,Downwind Biased,3.3649572649570736,ACV.Downwind Biased
+fly383,ACV,Unbiased,2.4736166800319364,ACV.Unbiased
+fly383,ACV,Upwind Biased,8.312461538461067,ACV.Upwind Biased
+fly383,Air,Downwind Biased,3.303999999999812,Air.Downwind Biased
+fly383,Air,Unbiased,2.6691993720563634,Air.Unbiased
+fly383,Air,Upwind Biased,3.1900835866259585,Air.Upwind Biased
+fly383,BEN,Downwind Biased,5.650980392156542,BEN.Downwind Biased
+fly383,BEN,Unbiased,2.849305555555394,BEN.Unbiased
+fly383,BEN,Upwind Biased,2.255238095237967,BEN.Upwind Biased
+fly384,ACV,Downwind Biased,3.234999999999816,ACV.Downwind Biased
+fly384,ACV,Unbiased,2.4274774774773396,ACV.Unbiased
+fly384,ACV,Upwind Biased,12.965833333332597,ACV.Upwind Biased
+fly384,Air,Downwind Biased,2.814516129032098,Air.Downwind Biased
+fly384,Air,Unbiased,2.488291900561206,Air.Unbiased
+fly384,Air,Upwind Biased,4.040740740740511,Air.Upwind Biased
+fly384,BEN,Downwind Biased,5.997512274958742,BEN.Downwind Biased
+fly384,BEN,Unbiased,2.7826073713065735,BEN.Unbiased
+fly384,BEN,Upwind Biased,2.616666666666518,BEN.Upwind Biased
+fly390,ACV,Downwind Biased,2.162499999999877,ACV.Downwind Biased
+fly390,ACV,Unbiased,1.7599999999998999,ACV.Unbiased
+fly390,ACV,Upwind Biased,17.588018433178725,ACV.Upwind Biased
+fly390,Air,Downwind Biased,5.030614973261747,Air.Downwind Biased
+fly390,Air,Unbiased,3.5692348008383714,Air.Unbiased
+fly390,Air,Upwind Biased,3.990999999999773,Air.Upwind Biased
+fly390,BEN,Downwind Biased,11.194871794871158,BEN.Downwind Biased
+fly390,BEN,Unbiased,2.394188034187898,BEN.Unbiased
+fly390,BEN,Upwind Biased,3.8301587301585123,BEN.Upwind Biased
+fly396,ACV,Downwind Biased,2.2166666666665407,ACV.Downwind Biased
+fly396,ACV,Unbiased,2.468894830659396,ACV.Unbiased
+fly396,ACV,Upwind Biased,14.752564102563264,ACV.Upwind Biased
+fly396,Air,Downwind Biased,3.1110144927534464,Air.Downwind Biased
+fly396,Air,Unbiased,3.0637260273970863,Air.Unbiased
+fly396,Air,Upwind Biased,3.1143178410792833,Air.Upwind Biased
+fly396,BEN,Downwind Biased,6.778376268539818,BEN.Downwind Biased
+fly396,BEN,Unbiased,3.6473837209300255,BEN.Unbiased
+fly396,BEN,Upwind Biased,2.3619047619046274,BEN.Upwind Biased
+fly399,ACV,Downwind Biased,2.266666666666538,ACV.Downwind Biased
+fly399,ACV,Unbiased,2.2898829431436827,ACV.Unbiased
+fly399,ACV,Upwind Biased,14.358928571427754,ACV.Upwind Biased
+fly399,Air,Downwind Biased,3.865692640692421,Air.Downwind Biased
+fly399,Air,Unbiased,2.94710717163561,Air.Unbiased
+fly399,Air,Upwind Biased,2.858995502248713,Air.Upwind Biased
+fly399,BEN,Downwind Biased,5.422608958837464,BEN.Downwind Biased
+fly399,BEN,Unbiased,2.943143068939788,BEN.Unbiased
+fly399,BEN,Upwind Biased,2.3409722222220894,BEN.Upwind Biased
+fly401,ACV,Downwind Biased,3.266666666666481,ACV.Downwind Biased
+fly401,ACV,Unbiased,2.7721283783782207,ACV.Unbiased
+fly401,ACV,Upwind Biased,7.176245847175672,ACV.Upwind Biased
+fly401,Air,Downwind Biased,2.9233333333331672,Air.Downwind Biased
+fly401,Air,Unbiased,2.266304347825958,Air.Unbiased
+fly401,Air,Upwind Biased,4.0016666666664396,Air.Upwind Biased
+fly401,BEN,Downwind Biased,5.567302052785607,BEN.Downwind Biased
+fly401,BEN,Unbiased,2.350109349371108,BEN.Unbiased
+fly401,BEN,Upwind Biased,2.3282051282049956,BEN.Upwind Biased
+fly402,ACV,Downwind Biased,2.62948717948703,ACV.Downwind Biased
+fly402,ACV,Unbiased,2.9192207792206135,ACV.Unbiased
+fly402,ACV,Upwind Biased,6.406366267052137,ACV.Upwind Biased
+fly402,Air,Downwind Biased,5.233333333333036,Air.Downwind Biased
+fly402,Air,Unbiased,5.082057823128963,Air.Unbiased
+fly402,Air,Upwind Biased,5.468398268397957,Air.Upwind Biased
+fly402,BEN,Downwind Biased,6.2473292765378465,BEN.Downwind Biased
+fly402,BEN,Unbiased,2.8564912280700128,BEN.Unbiased
+fly402,BEN,Upwind Biased,2.0118012422359106,BEN.Upwind Biased
+fly405,ACV,Downwind Biased,2.8699999999998367,ACV.Downwind Biased
+fly405,ACV,Unbiased,1.6415151515150583,ACV.Unbiased
+fly405,ACV,Upwind Biased,17.966263440859194,ACV.Upwind Biased
+fly405,Air,Downwind Biased,3.016666666666495,Air.Downwind Biased
+fly405,Air,Unbiased,2.842407407407246,Air.Unbiased
+fly405,Air,Upwind Biased,4.422916666666415,Air.Upwind Biased
+fly405,BEN,Downwind Biased,6.083467230443629,BEN.Downwind Biased
+fly405,BEN,Unbiased,4.0371081900907715,BEN.Unbiased
+fly405,BEN,Upwind Biased,3.2722222222220365,BEN.Upwind Biased
+fly407,ACV,Downwind Biased,2.2774999999998706,ACV.Downwind Biased
+fly407,ACV,Unbiased,2.5460858585857142,ACV.Unbiased
+fly407,ACV,Upwind Biased,5.990221455277197,ACV.Upwind Biased
+fly407,Air,Downwind Biased,3.523970856101803,Air.Downwind Biased
+fly407,Air,Unbiased,3.2659463487330482,Air.Unbiased
+fly407,Air,Upwind Biased,3.0473039215684543,Air.Upwind Biased
+fly407,BEN,Downwind Biased,2.7739205955333412,BEN.Downwind Biased
+fly407,BEN,Unbiased,2.0148829431436983,BEN.Unbiased
+fly407,BEN,Upwind Biased,1.9313131313130216,BEN.Upwind Biased
+fly408,ACV,Downwind Biased,4.0293706293704,ACV.Downwind Biased
+fly408,ACV,Unbiased,2.5453057708870217,ACV.Unbiased
+fly408,ACV,Upwind Biased,8.278702570378966,ACV.Upwind Biased
+fly408,Air,Downwind Biased,3.4008780487802945,Air.Downwind Biased
+fly408,Air,Unbiased,2.8586021505374717,Air.Unbiased
+fly408,Air,Upwind Biased,3.668534482758412,Air.Upwind Biased
+fly408,BEN,Downwind Biased,7.922701688554897,BEN.Downwind Biased
+fly408,BEN,Unbiased,3.5690476190474163,BEN.Unbiased
+fly408,BEN,Upwind Biased,3.3233333333331445,BEN.Upwind Biased
+fly412,ACV,Downwind Biased,2.8666666666665037,ACV.Downwind Biased
+fly412,ACV,Unbiased,2.307417582417451,ACV.Unbiased
+fly412,ACV,Upwind Biased,15.891749999999096,ACV.Upwind Biased
+fly412,Air,Downwind Biased,5.360113960113655,Air.Downwind Biased
+fly412,Air,Unbiased,4.492645161290067,Air.Unbiased
+fly412,Air,Upwind Biased,3.7666666666664526,Air.Upwind Biased
+fly412,BEN,Downwind Biased,18.268215892052936,BEN.Downwind Biased
+fly412,BEN,Unbiased,2.6998245614033554,BEN.Unbiased
+fly412,BEN,Upwind Biased,3.167676767676588,BEN.Upwind Biased
+fly426,ACV,Downwind Biased,3.0699999999998253,ACV.Downwind Biased
+fly426,ACV,Unbiased,2.6021822849805964,ACV.Unbiased
+fly426,ACV,Upwind Biased,9.49547908232065,ACV.Upwind Biased
+fly426,Air,Downwind Biased,3.580194805194602,Air.Downwind Biased
+fly426,Air,Unbiased,2.513068181818039,Air.Unbiased
+fly426,Air,Upwind Biased,4.797670250895784,Air.Upwind Biased
+fly426,BEN,Downwind Biased,6.411402789171087,BEN.Downwind Biased
+fly426,BEN,Unbiased,3.320284477427146,BEN.Unbiased
+fly426,BEN,Upwind Biased,2.259999999999872,BEN.Upwind Biased

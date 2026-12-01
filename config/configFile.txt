@@ -1,0 +1,30 @@
+## FicTrac v2.1.1 config file (build date May 28 2022)
+c2a_cnrs_xy      : { 450, 235, 260, 232, 257, 430, 455, 434 }
+c2a_cnrs_xz      : { 218, 18, 378, 18, 379, 175, 219, 175 }
+c2a_cnrs_yz      : { 210, 53, 30, 53, 27, 248, 210, 247 }
+c2a_r            : { 1.162873, -1.345048, -1.303087 }
+c2a_src          : c2a_cnrs_yz
+c2a_t            : { 0.015762, 0.019946, 2.989203 }
+do_display       : y
+fisheye          : n
+max_bad_frames   : 25
+opt_bound        : 0.35
+opt_do_global    : n
+opt_max_err      : 22000
+opt_max_evals    : 50
+opt_tol          : 0.001
+q_factor         : 6
+roi_c            : { 0.002223, 0.019919, 0.999799 }
+roi_circ         : { 44, 225, 149, 74, 250, 203 }
+roi_ignr         : { { 34, 173, 54, 152, 70, 132, 95, 108, 116, 91, 125, 78, 124, 66, 74, 89, 43, 120, 31, 155 }, { 153, 68, 158, 90, 181, 104, 215, 130, 238, 151, 246, 165, 260, 151, 249, 117, 219, 93, 184, 67 }, { 46, 238, 104, 239, 168, 240, 210, 242, 241, 241, 250, 262, 38, 264 } }
+roi_r            : 0.042997
+save_debug       : y
+save_raw         : n
+sock_host        : 127.0.0.1
+sock_port        : 65535
+src_fn           : c:/Users/Comp_Neuro_Lab_14/Desktop/smith/flyVR/matrixStatic/config/test3.avi
+src_fps          : 96.29
+thr_ratio        : 1.25
+thr_win_pc       : 0.25
+vfov             : 6
+vid_codec        : h264

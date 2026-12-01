@@ -1,0 +1,4924 @@
+ before  10 10
+after  30 30
+Starting EM fitting
+
+============= EM iteration 1 =============
+
+Likelihood = -448405.55
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 19970.8
+ State 1: minimize success=True, obj = 23376
+ State 2: minimize success=True, obj = 85990
+
+--- Circular-Gaussian updates ---
+  mu = [   2.35, -122.74,    1.46]
+  k successfully Converged
+  ? = [0.29, 0.05, 0.1 ]
+
+============= EM iteration 2 =============
+
+Likelihood = -407483.65
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 20384
+ State 1: minimize success=True, obj = 23787.2
+ State 2: minimize success=True, obj = 84961
+
+--- Circular-Gaussian updates ---
+  mu = [  -7.93, -120.  ,    6.61]
+  k successfully Converged
+  ? = [3.86e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 3 =============
+
+Likelihood = -406360.36
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 23316.5
+ State 1: minimize success=True, obj = 26651.5
+ State 2: minimize success=True, obj = 76258.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -10.9 , -120.  ,   21.82]
+  k successfully Converged
+  ? = [5.6e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 4 =============
+
+Likelihood = -402528.34
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 26944.7
+ State 1: minimize success=True, obj = 29964.5
+ State 2: minimize success=True, obj = 62757
+
+--- Circular-Gaussian updates ---
+  mu = [ -16.69, -120.  ,   37.8 ]
+  k successfully Converged
+  ? = [5.61e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 5 =============
+
+Likelihood = -400871.64
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 27923.5
+ State 1: minimize success=True, obj = 30721.1
+ State 2: minimize success=True, obj = 58347.6
+
+--- Circular-Gaussian updates ---
+  mu = [  -9.09, -120.  ,   18.3 ]
+  k successfully Converged
+  ? = [5.03e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 6 =============
+
+Likelihood = -400114.06
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 29484.2
+ State 1: minimize success=True, obj = 32176.9
+ State 2: minimize success=True, obj = 54787.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -17.94, -120.  ,   29.27]
+  k successfully Converged
+  ? = [4.45e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 7 =============
+
+Likelihood = -399691.49
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 30774
+ State 1: minimize success=True, obj = 33404.6
+ State 2: minimize success=True, obj = 51998.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.32, -120.  ,   31.8 ]
+  k successfully Converged
+  ? = [4.19e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 8 =============
+
+Likelihood = -399561.71
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 31753.6
+ State 1: minimize success=True, obj = 34344.1
+ State 2: minimize success=True, obj = 49876.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -23.84, -120.  ,   32.84]
+  k successfully Converged
+  ? = [4.03e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 9 =============
+
+Likelihood = -399467.86
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 32530
+ State 1: minimize success=True, obj = 35090.1
+ State 2: minimize success=True, obj = 48180.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -24.09, -120.  ,   33.14]
+  k successfully Converged
+  ? = [3.93e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 10 =============
+
+Likelihood = -399396.60
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 33148.8
+ State 1: minimize success=True, obj = 35682.6
+ State 2: minimize success=True, obj = 46818.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -23.87, -120.  ,   33.14]
+  k successfully Converged
+  ? = [3.86e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 11 =============
+
+Likelihood = -399341.40
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 33645.7
+ State 1: minimize success=True, obj = 36154.1
+ State 2: minimize success=True, obj = 45721.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -23.51, -120.  ,   33.03]
+  k successfully Converged
+  ? = [3.8e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 12 =============
+
+Likelihood = -399298.07
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34048.7
+ State 1: minimize success=True, obj = 36530.5
+ State 2: minimize success=True, obj = 44832.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -23.14, -120.  ,   32.87]
+  k successfully Converged
+  ? = [3.76e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 13 =============
+
+Likelihood = -399273.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34320.8
+ State 1: minimize success=True, obj = 36772.3
+ State 2: minimize success=True, obj = 44252
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.86, -120.  ,   32.7 ]
+  k successfully Converged
+  ? = [3.73e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 14 =============
+
+Likelihood = -399271.76
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34418.6
+ State 1: minimize success=True, obj = 36833.4
+ State 2: minimize success=True, obj = 44083.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.73, -120.  ,   32.53]
+  k successfully Converged
+  ? = [3.71e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 15 =============
+
+Likelihood = -399271.13
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34461.5
+ State 1: minimize success=True, obj = 36836.8
+ State 2: minimize success=True, obj = 44029.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.67, -120.  ,   32.41]
+  k successfully Converged
+  ? = [3.7e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 16 =============
+
+Likelihood = -399270.66
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34487.7
+ State 1: minimize success=True, obj = 36821.3
+ State 2: minimize success=True, obj = 44012.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.64, -120.  ,   32.31]
+  k successfully Converged
+  ? = [3.7e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 17 =============
+
+Likelihood = -399270.23
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34508.7
+ State 1: minimize success=True, obj = 36799.5
+ State 2: minimize success=True, obj = 44008.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.62, -120.  ,   32.24]
+  k successfully Converged
+  ? = [3.69e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 18 =============
+
+Likelihood = -399269.83
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34528.4
+ State 1: minimize success=True, obj = 36775.8
+ State 2: minimize success=True, obj = 44009.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.6 , -120.  ,   32.19]
+  k successfully Converged
+  ? = [3.69e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 19 =============
+
+Likelihood = -399269.43
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34547.9
+ State 1: minimize success=True, obj = 36751.7
+ State 2: minimize success=True, obj = 44011.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.59, -120.  ,   32.15]
+  k successfully Converged
+  ? = [3.69e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 20 =============
+
+Likelihood = -399269.03
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34567.5
+ State 1: minimize success=True, obj = 36727.7
+ State 2: minimize success=True, obj = 44013.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.58, -120.  ,   32.12]
+  k successfully Converged
+  ? = [3.68e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 21 =============
+
+Likelihood = -399268.63
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34587.3
+ State 1: minimize success=True, obj = 36703.8
+ State 2: minimize success=True, obj = 44015.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.57, -120.  ,   32.09]
+  k successfully Converged
+  ? = [3.68e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 22 =============
+
+Likelihood = -399268.24
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34607.3
+ State 1: minimize success=True, obj = 36680.3
+ State 2: minimize success=True, obj = 44017.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.56, -120.  ,   32.07]
+  k successfully Converged
+  ? = [3.68e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 23 =============
+
+Likelihood = -399267.85
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34627.2
+ State 1: minimize success=True, obj = 36656.9
+ State 2: minimize success=True, obj = 44019.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.55, -120.  ,   32.04]
+  k successfully Converged
+  ? = [3.68e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 24 =============
+
+Likelihood = -399267.46
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34647.2
+ State 1: minimize success=True, obj = 36633.7
+ State 2: minimize success=True, obj = 44021.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.54, -120.  ,   32.02]
+  k successfully Converged
+  ? = [3.67e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 25 =============
+
+Likelihood = -399267.07
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34667.1
+ State 1: minimize success=True, obj = 36610.8
+ State 2: minimize success=True, obj = 44023.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.54, -120.  ,   32.01]
+  k successfully Converged
+  ? = [3.67e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 26 =============
+
+Likelihood = -399266.68
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34687
+ State 1: minimize success=True, obj = 36588
+ State 2: minimize success=True, obj = 44025.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.53, -120.  ,   31.99]
+  k successfully Converged
+  ? = [3.67e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 27 =============
+
+Likelihood = -399266.30
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34706.7
+ State 1: minimize success=True, obj = 36565.3
+ State 2: minimize success=True, obj = 44027.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.52, -120.  ,   31.97]
+  k successfully Converged
+  ? = [3.67e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 28 =============
+
+Likelihood = -399265.91
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34726.4
+ State 1: minimize success=True, obj = 36542.9
+ State 2: minimize success=True, obj = 44028.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.51, -120.  ,   31.95]
+  k successfully Converged
+  ? = [3.67e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 29 =============
+
+Likelihood = -399265.53
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34745.9
+ State 1: minimize success=True, obj = 36520.6
+ State 2: minimize success=True, obj = 44030.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.51, -120.  ,   31.94]
+  k successfully Converged
+  ? = [3.66e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 30 =============
+
+Likelihood = -399265.15
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34765.4
+ State 1: minimize success=True, obj = 36498.6
+ State 2: minimize success=True, obj = 44032.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.5 , -120.  ,   31.92]
+  k successfully Converged
+  ? = [3.66e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 31 =============
+
+Likelihood = -399264.77
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34784.6
+ State 1: minimize success=True, obj = 36476.5
+ State 2: minimize success=True, obj = 44033.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.49, -120.  ,   31.91]
+  k successfully Converged
+  ? = [3.66e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 32 =============
+
+Likelihood = -399264.40
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34803.8
+ State 1: minimize success=True, obj = 36454.8
+ State 2: minimize success=True, obj = 44035.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.49, -120.  ,   31.89]
+  k successfully Converged
+  ? = [3.66e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 33 =============
+
+Likelihood = -399264.02
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34822.9
+ State 1: minimize success=True, obj = 36433.1
+ State 2: minimize success=True, obj = 44037
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.48, -120.  ,   31.88]
+  k successfully Converged
+  ? = [3.66e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 34 =============
+
+Likelihood = -399263.65
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34841.9
+ State 1: minimize success=True, obj = 36411.6
+ State 2: minimize success=True, obj = 44038.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.47, -120.  ,   31.87]
+  k successfully Converged
+  ? = [3.66e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 35 =============
+
+Likelihood = -399263.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34860.7
+ State 1: minimize success=True, obj = 36390.3
+ State 2: minimize success=True, obj = 44040.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.47, -120.  ,   31.85]
+  k successfully Converged
+  ? = [3.65e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 36 =============
+
+Likelihood = -399262.91
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34879.4
+ State 1: minimize success=True, obj = 36369.1
+ State 2: minimize success=True, obj = 44041.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.46, -120.  ,   31.84]
+  k successfully Converged
+  ? = [3.65e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 37 =============
+
+Likelihood = -399262.54
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34898.1
+ State 1: minimize success=True, obj = 36348.1
+ State 2: minimize success=True, obj = 44043.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.45, -120.  ,   31.83]
+  k successfully Converged
+  ? = [3.65e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 38 =============
+
+Likelihood = -399262.18
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34916.6
+ State 1: minimize success=True, obj = 36327.2
+ State 2: minimize success=True, obj = 44044.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.45, -120.  ,   31.81]
+  k successfully Converged
+  ? = [3.65e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 39 =============
+
+Likelihood = -399261.82
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34935
+ State 1: minimize success=True, obj = 36306.4
+ State 2: minimize success=True, obj = 44046.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.44, -120.  ,   31.8 ]
+  k successfully Converged
+  ? = [3.65e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 40 =============
+
+Likelihood = -399261.46
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34953.3
+ State 1: minimize success=True, obj = 36285.8
+ State 2: minimize success=True, obj = 44047.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.43, -120.  ,   31.79]
+  k successfully Converged
+  ? = [3.65e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 41 =============
+
+Likelihood = -399261.10
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34971.5
+ State 1: minimize success=True, obj = 36265.3
+ State 2: minimize success=True, obj = 44049
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.43, -120.  ,   31.78]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 42 =============
+
+Likelihood = -399260.74
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34989.6
+ State 1: minimize success=True, obj = 36245
+ State 2: minimize success=True, obj = 44050.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.42, -120.  ,   31.77]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 43 =============
+
+Likelihood = -399260.38
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35007.6
+ State 1: minimize success=True, obj = 36224.8
+ State 2: minimize success=True, obj = 44051.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.42, -120.  ,   31.76]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 44 =============
+
+Likelihood = -399260.03
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35025.5
+ State 1: minimize success=True, obj = 36204.7
+ State 2: minimize success=True, obj = 44053
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.41, -120.  ,   31.75]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 45 =============
+
+Likelihood = -399259.68
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35043.4
+ State 1: minimize success=True, obj = 36184.8
+ State 2: minimize success=True, obj = 44054.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.4 , -120.  ,   31.74]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 46 =============
+
+Likelihood = -399259.33
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35061.2
+ State 1: minimize success=True, obj = 36164.9
+ State 2: minimize success=True, obj = 44055.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.4 , -120.  ,   31.73]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 47 =============
+
+Likelihood = -399258.98
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35078.9
+ State 1: minimize success=True, obj = 36145.2
+ State 2: minimize success=True, obj = 44056.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.39, -120.  ,   31.73]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 48 =============
+
+Likelihood = -399258.64
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35096.5
+ State 1: minimize success=True, obj = 36125.6
+ State 2: minimize success=True, obj = 44058
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.39, -120.  ,   31.72]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 49 =============
+
+Likelihood = -399258.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35114.1
+ State 1: minimize success=True, obj = 36106.1
+ State 2: minimize success=True, obj = 44059.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.38, -120.  ,   31.71]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 50 =============
+
+Likelihood = -399257.95
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35131.6
+ State 1: minimize success=True, obj = 36086.7
+ State 2: minimize success=True, obj = 44060.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.37, -120.  ,   31.7 ]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 51 =============
+
+Likelihood = -399257.60
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35149.1
+ State 1: minimize success=True, obj = 36067.4
+ State 2: minimize success=True, obj = 44061.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.37, -120.  ,   31.7 ]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 52 =============
+
+Likelihood = -399257.26
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35166.5
+ State 1: minimize success=True, obj = 36048.1
+ State 2: minimize success=True, obj = 44062.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.36, -120.  ,   31.69]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 53 =============
+
+Likelihood = -399256.92
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35183.9
+ State 1: minimize success=True, obj = 36029
+ State 2: minimize success=True, obj = 44063.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.36, -120.  ,   31.69]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 54 =============
+
+Likelihood = -399256.59
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35201.3
+ State 1: minimize success=True, obj = 36009.9
+ State 2: minimize success=True, obj = 44064.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.35, -120.  ,   31.68]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 55 =============
+
+Likelihood = -399256.25
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35218.6
+ State 1: minimize success=True, obj = 35990.9
+ State 2: minimize success=True, obj = 44065.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.34, -120.  ,   31.68]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 56 =============
+
+Likelihood = -399255.91
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35235.9
+ State 1: minimize success=True, obj = 35971.9
+ State 2: minimize success=True, obj = 44066.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.34, -120.  ,   31.68]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 57 =============
+
+Likelihood = -399255.58
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35253.2
+ State 1: minimize success=True, obj = 35953
+ State 2: minimize success=True, obj = 44067.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.33, -120.  ,   31.68]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 58 =============
+
+Likelihood = -399255.24
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35270.5
+ State 1: minimize success=True, obj = 35934.2
+ State 2: minimize success=True, obj = 44068.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.33, -120.  ,   31.67]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 59 =============
+
+Likelihood = -399254.91
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35287.9
+ State 1: minimize success=True, obj = 35915.4
+ State 2: minimize success=True, obj = 44069.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.32, -120.  ,   31.67]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 60 =============
+
+Likelihood = -399254.57
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35305.2
+ State 1: minimize success=True, obj = 35896.6
+ State 2: minimize success=True, obj = 44070.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.32, -120.  ,   31.67]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 61 =============
+
+Likelihood = -399254.24
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35322.5
+ State 1: minimize success=True, obj = 35877.8
+ State 2: minimize success=True, obj = 44071.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.31, -120.  ,   31.67]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 62 =============
+
+Likelihood = -399253.91
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35339.9
+ State 1: minimize success=True, obj = 35859
+ State 2: minimize success=True, obj = 44072.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.31, -120.  ,   31.67]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 63 =============
+
+Likelihood = -399253.58
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35357.4
+ State 1: minimize success=True, obj = 35840.3
+ State 2: minimize success=True, obj = 44072.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.3 , -120.  ,   31.67]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 64 =============
+
+Likelihood = -399253.24
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35374.8
+ State 1: minimize success=True, obj = 35821.5
+ State 2: minimize success=True, obj = 44073.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.29, -120.  ,   31.67]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 65 =============
+
+Likelihood = -399252.91
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35392.4
+ State 1: minimize success=True, obj = 35802.8
+ State 2: minimize success=True, obj = 44074.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.29, -120.  ,   31.68]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 66 =============
+
+Likelihood = -399252.58
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35410
+ State 1: minimize success=True, obj = 35784
+ State 2: minimize success=True, obj = 44075.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.28, -120.  ,   31.68]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 67 =============
+
+Likelihood = -399252.24
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35427.6
+ State 1: minimize success=True, obj = 35765.1
+ State 2: minimize success=True, obj = 44075.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.28, -120.  ,   31.68]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 68 =============
+
+Likelihood = -399251.91
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35445.4
+ State 1: minimize success=True, obj = 35746.2
+ State 2: minimize success=True, obj = 44076.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.27, -120.  ,   31.69]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 69 =============
+
+Likelihood = -399251.57
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35463.2
+ State 1: minimize success=True, obj = 35727.3
+ State 2: minimize success=True, obj = 44077.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.27, -120.  ,   31.69]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 70 =============
+
+Likelihood = -399251.24
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35481.2
+ State 1: minimize success=True, obj = 35708.3
+ State 2: minimize success=True, obj = 44077.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.26, -120.  ,   31.7 ]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 71 =============
+
+Likelihood = -399250.90
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35499.3
+ State 1: minimize success=True, obj = 35689.2
+ State 2: minimize success=True, obj = 44078.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.25, -120.  ,   31.7 ]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 72 =============
+
+Likelihood = -399250.56
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35517.5
+ State 1: minimize success=True, obj = 35670.1
+ State 2: minimize success=True, obj = 44078.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.25, -120.  ,   31.71]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 73 =============
+
+Likelihood = -399250.22
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35535.8
+ State 1: minimize success=True, obj = 35650.8
+ State 2: minimize success=True, obj = 44079.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.24, -120.  ,   31.72]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 74 =============
+
+Likelihood = -399249.88
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35554.3
+ State 1: minimize success=True, obj = 35631.5
+ State 2: minimize success=True, obj = 44079.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.24, -120.  ,   31.73]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 75 =============
+
+Likelihood = -399249.53
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35573
+ State 1: minimize success=True, obj = 35612
+ State 2: minimize success=True, obj = 44080.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.23, -120.  ,   31.74]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 76 =============
+
+Likelihood = -399249.19
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35591.8
+ State 1: minimize success=True, obj = 35592.4
+ State 2: minimize success=True, obj = 44080.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.22, -120.  ,   31.75]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 77 =============
+
+Likelihood = -399248.84
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35610.8
+ State 1: minimize success=True, obj = 35572.7
+ State 2: minimize success=True, obj = 44081.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.22, -120.  ,   31.76]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 78 =============
+
+Likelihood = -399248.49
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35630
+ State 1: minimize success=True, obj = 35552.7
+ State 2: minimize success=True, obj = 44081.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.21, -120.  ,   31.77]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 79 =============
+
+Likelihood = -399248.13
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35649.4
+ State 1: minimize success=True, obj = 35532.7
+ State 2: minimize success=True, obj = 44081.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.2 , -120.  ,   31.78]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 80 =============
+
+Likelihood = -399247.78
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35669.1
+ State 1: minimize success=True, obj = 35512.4
+ State 2: minimize success=True, obj = 44082.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.2 , -120.  ,   31.79]
+  k successfully Converged
+  ? = [3.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 81 =============
+
+Likelihood = -399247.42
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35688.9
+ State 1: minimize success=True, obj = 35492
+ State 2: minimize success=True, obj = 44082.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.19, -120.  ,   31.81]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 82 =============
+
+Likelihood = -399247.05
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35709.1
+ State 1: minimize success=True, obj = 35471.3
+ State 2: minimize success=True, obj = 44082.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.18, -120.  ,   31.82]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 83 =============
+
+Likelihood = -399246.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35729.4
+ State 1: minimize success=True, obj = 35450.5
+ State 2: minimize success=True, obj = 44083
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.18, -120.  ,   31.84]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 84 =============
+
+Likelihood = -399246.32
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35750.1
+ State 1: minimize success=True, obj = 35429.4
+ State 2: minimize success=True, obj = 44083.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.17, -120.  ,   31.85]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 85 =============
+
+Likelihood = -399245.94
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35771
+ State 1: minimize success=True, obj = 35408
+ State 2: minimize success=True, obj = 44083.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.16, -120.  ,   31.87]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 86 =============
+
+Likelihood = -399245.56
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35792.3
+ State 1: minimize success=True, obj = 35386.4
+ State 2: minimize success=True, obj = 44083.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.16, -120.  ,   31.89]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 87 =============
+
+Likelihood = -399245.18
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35813.8
+ State 1: minimize success=True, obj = 35364.5
+ State 2: minimize success=True, obj = 44083.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.15, -120.  ,   31.91]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 88 =============
+
+Likelihood = -399244.79
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35835.7
+ State 1: minimize success=True, obj = 35342.3
+ State 2: minimize success=True, obj = 44083.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.14, -120.  ,   31.93]
+  k successfully Converged
+  ? = [3.64e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 89 =============
+
+Likelihood = -399244.39
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35858
+ State 1: minimize success=True, obj = 35319.8
+ State 2: minimize success=True, obj = 44084
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.13, -120.  ,   31.95]
+  k successfully Converged
+  ? = [3.65e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 90 =============
+
+Likelihood = -399244.00
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35880.6
+ State 1: minimize success=True, obj = 35297
+ State 2: minimize success=True, obj = 44084.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.13, -120.  ,   31.97]
+  k successfully Converged
+  ? = [3.65e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 91 =============
+
+Likelihood = -399243.59
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35903.6
+ State 1: minimize success=True, obj = 35273.9
+ State 2: minimize success=True, obj = 44084.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.12, -120.  ,   32.  ]
+  k successfully Converged
+  ? = [3.65e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 92 =============
+
+Likelihood = -399243.18
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35927
+ State 1: minimize success=True, obj = 35250.4
+ State 2: minimize success=True, obj = 44084.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.11, -120.  ,   32.02]
+  k successfully Converged
+  ? = [3.65e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 93 =============
+
+Likelihood = -399242.76
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35950.9
+ State 1: minimize success=True, obj = 35226.5
+ State 2: minimize success=True, obj = 44084.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.1 , -120.  ,   32.05]
+  k successfully Converged
+  ? = [3.65e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 94 =============
+
+Likelihood = -399242.34
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35975.1
+ State 1: minimize success=True, obj = 35202.2
+ State 2: minimize success=True, obj = 44084
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.09, -120.  ,   32.07]
+  k successfully Converged
+  ? = [3.66e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 95 =============
+
+Likelihood = -399241.90
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35999.8
+ State 1: minimize success=True, obj = 35177.6
+ State 2: minimize success=True, obj = 44083.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.08, -120.  ,   32.1 ]
+  k successfully Converged
+  ? = [3.66e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 96 =============
+
+Likelihood = -399241.46
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36025
+ State 1: minimize success=True, obj = 35152.5
+ State 2: minimize success=True, obj = 44083.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.08, -120.  ,   32.13]
+  k successfully Converged
+  ? = [3.66e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 97 =============
+
+Likelihood = -399241.02
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36050.7
+ State 1: minimize success=True, obj = 35126.9
+ State 2: minimize success=True, obj = 44083.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.07, -120.  ,   32.16]
+  k successfully Converged
+  ? = [3.66e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 98 =============
+
+Likelihood = -399240.56
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36076.8
+ State 1: minimize success=True, obj = 35100.9
+ State 2: minimize success=True, obj = 44083.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.06, -120.  ,   32.19]
+  k successfully Converged
+  ? = [3.67e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 99 =============
+
+Likelihood = -399240.10
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36103.6
+ State 1: minimize success=True, obj = 35074.4
+ State 2: minimize success=True, obj = 44083.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.05, -120.  ,   32.22]
+  k successfully Converged
+  ? = [3.67e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 100 =============
+
+Likelihood = -399239.63
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36130.8
+ State 1: minimize success=True, obj = 35047.4
+ State 2: minimize success=True, obj = 44083.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.04, -120.  ,   32.26]
+  k successfully Converged
+  ? = [3.67e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 101 =============
+
+Likelihood = -399239.15
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36158.7
+ State 1: minimize success=True, obj = 35019.9
+ State 2: minimize success=True, obj = 44082.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.03, -120.  ,   32.29]
+  k successfully Converged
+  ? = [3.68e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 102 =============
+
+Likelihood = -399238.65
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36187.1
+ State 1: minimize success=True, obj = 34991.8
+ State 2: minimize success=True, obj = 44082.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.02, -120.  ,   32.33]
+  k successfully Converged
+  ? = [3.68e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 103 =============
+
+Likelihood = -399238.15
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36216.1
+ State 1: minimize success=True, obj = 34963.2
+ State 2: minimize success=True, obj = 44082.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -22.01, -120.  ,   32.37]
+  k successfully Converged
+  ? = [3.68e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 104 =============
+
+Likelihood = -399237.64
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36245.8
+ State 1: minimize success=True, obj = 34934
+ State 2: minimize success=True, obj = 44081.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -22. , -120. ,   32.4]
+  k successfully Converged
+  ? = [3.69e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 105 =============
+
+Likelihood = -399237.12
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36276.2
+ State 1: minimize success=True, obj = 34904.1
+ State 2: minimize success=True, obj = 44081.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.99, -120.  ,   32.45]
+  k successfully Converged
+  ? = [3.69e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 106 =============
+
+Likelihood = -399236.58
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36307.2
+ State 1: minimize success=True, obj = 34873.6
+ State 2: minimize success=True, obj = 44081.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.98, -120.  ,   32.49]
+  k successfully Converged
+  ? = [3.69e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 107 =============
+
+Likelihood = -399236.03
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36340
+ State 1: minimize success=True, obj = 34843.2
+ State 2: minimize success=True, obj = 44079.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.96, -120.  ,   32.53]
+  k successfully Converged
+  ? = [3.7e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 108 =============
+
+Likelihood = -399235.47
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36372.8
+ State 1: minimize success=True, obj = 34811.6
+ State 2: minimize success=True, obj = 44078.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.95, -120.  ,   32.58]
+  k successfully Converged
+  ? = [3.7e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 109 =============
+
+Likelihood = -399234.90
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36406.3
+ State 1: minimize success=True, obj = 34779.2
+ State 2: minimize success=True, obj = 44077.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.94, -120.  ,   32.63]
+  k successfully Converged
+  ? = [3.71e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 110 =============
+
+Likelihood = -399234.32
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36440.4
+ State 1: minimize success=True, obj = 34746
+ State 2: minimize success=True, obj = 44076.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.93, -120.  ,   32.68]
+  k successfully Converged
+  ? = [3.71e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 111 =============
+
+Likelihood = -399233.72
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36475.4
+ State 1: minimize success=True, obj = 34711.9
+ State 2: minimize success=True, obj = 44076.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.92, -120.  ,   32.73]
+  k successfully Converged
+  ? = [3.71e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 112 =============
+
+Likelihood = -399233.10
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36511.2
+ State 1: minimize success=True, obj = 34677.1
+ State 2: minimize success=True, obj = 44075.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.9 , -120.  ,   32.78]
+  k successfully Converged
+  ? = [3.72e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 113 =============
+
+Likelihood = -399232.47
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36547.9
+ State 1: minimize success=True, obj = 34641.4
+ State 2: minimize success=True, obj = 44074.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.89, -120.  ,   32.84]
+  k successfully Converged
+  ? = [3.72e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 114 =============
+
+Likelihood = -399231.82
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36585.5
+ State 1: minimize success=True, obj = 34604.8
+ State 2: minimize success=True, obj = 44074.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.88, -120.  ,   32.89]
+  k successfully Converged
+  ? = [3.73e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 115 =============
+
+Likelihood = -399231.16
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36624.1
+ State 1: minimize success=True, obj = 34567.4
+ State 2: minimize success=True, obj = 44073.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.86, -120.  ,   32.95]
+  k successfully Converged
+  ? = [3.73e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 116 =============
+
+Likelihood = -399230.48
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36663.8
+ State 1: minimize success=True, obj = 34529
+ State 2: minimize success=True, obj = 44072.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.85, -120.  ,   33.02]
+  k successfully Converged
+  ? = [3.74e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 117 =============
+
+Likelihood = -399229.78
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36704.4
+ State 1: minimize success=True, obj = 34489.6
+ State 2: minimize success=True, obj = 44071.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.83, -120.  ,   33.08]
+  k successfully Converged
+  ? = [3.74e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 118 =============
+
+Likelihood = -399229.07
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36746.1
+ State 1: minimize success=True, obj = 34449.3
+ State 2: minimize success=True, obj = 44070.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.82, -120.  ,   33.15]
+  k successfully Converged
+  ? = [3.75e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 119 =============
+
+Likelihood = -399228.33
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36788.9
+ State 1: minimize success=True, obj = 34407.9
+ State 2: minimize success=True, obj = 44070
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.8 , -120.  ,   33.21]
+  k successfully Converged
+  ? = [3.76e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 120 =============
+
+Likelihood = -399227.57
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36832.9
+ State 1: minimize success=True, obj = 34365.5
+ State 2: minimize success=True, obj = 44069
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.79, -120.  ,   33.29]
+  k successfully Converged
+  ? = [3.76e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 121 =============
+
+Likelihood = -399226.79
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36878.1
+ State 1: minimize success=True, obj = 34321.9
+ State 2: minimize success=True, obj = 44068
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.77, -120.  ,   33.36]
+  k successfully Converged
+  ? = [3.77e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 122 =============
+
+Likelihood = -399225.99
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36924.6
+ State 1: minimize success=True, obj = 34277.1
+ State 2: minimize success=True, obj = 44067
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.75, -120.  ,   33.44]
+  k successfully Converged
+  ? = [3.77e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 123 =============
+
+Likelihood = -399225.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 36972.3
+ State 1: minimize success=True, obj = 34231.2
+ State 2: minimize success=True, obj = 44065.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.73, -120.  ,   33.52]
+  k successfully Converged
+  ? = [3.78e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 124 =============
+
+Likelihood = -399224.32
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37021.4
+ State 1: minimize success=True, obj = 34184
+ State 2: minimize success=True, obj = 44064.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.72, -120.  ,   33.6 ]
+  k successfully Converged
+  ? = [3.79e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 125 =============
+
+Likelihood = -399223.44
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37071.8
+ State 1: minimize success=True, obj = 34135.5
+ State 2: minimize success=True, obj = 44063.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.7 , -120.  ,   33.69]
+  k successfully Converged
+  ? = [3.8e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 126 =============
+
+Likelihood = -399222.54
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37123.7
+ State 1: minimize success=True, obj = 34085.6
+ State 2: minimize success=True, obj = 44062.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.68, -120.  ,   33.78]
+  k successfully Converged
+  ? = [3.8e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 127 =============
+
+Likelihood = -399221.61
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37177.2
+ State 1: minimize success=True, obj = 34034.3
+ State 2: minimize success=True, obj = 44061
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.66, -120.  ,   33.87]
+  k successfully Converged
+  ? = [3.81e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 128 =============
+
+Likelihood = -399220.65
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37232.2
+ State 1: minimize success=True, obj = 33981.6
+ State 2: minimize success=True, obj = 44059.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.64, -120.  ,   33.97]
+  k successfully Converged
+  ? = [3.82e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 129 =============
+
+Likelihood = -399219.66
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37288.8
+ State 1: minimize success=True, obj = 33927.4
+ State 2: minimize success=True, obj = 44058.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.62, -120.  ,   34.07]
+  k successfully Converged
+  ? = [3.83e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 130 =============
+
+Likelihood = -399218.64
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37347.1
+ State 1: minimize success=True, obj = 33871.6
+ State 2: minimize success=True, obj = 44056.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.59, -120.  ,   34.18]
+  k successfully Converged
+  ? = [3.84e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 131 =============
+
+Likelihood = -399217.59
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37407.2
+ State 1: minimize success=True, obj = 33814.2
+ State 2: minimize success=True, obj = 44055.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.57, -120.  ,   34.29]
+  k successfully Converged
+  ? = [3.85e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 132 =============
+
+Likelihood = -399216.50
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37469.1
+ State 1: minimize success=True, obj = 33755.1
+ State 2: minimize success=True, obj = 44053.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.55, -120.  ,   34.4 ]
+  k successfully Converged
+  ? = [3.86e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 133 =============
+
+Likelihood = -399215.37
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37533
+ State 1: minimize success=True, obj = 33694.2
+ State 2: minimize success=True, obj = 44051.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.52, -120.  ,   34.52]
+  k successfully Converged
+  ? = [3.86e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 134 =============
+
+Likelihood = -399214.21
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37598.8
+ State 1: minimize success=True, obj = 33631.4
+ State 2: minimize success=True, obj = 44050
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.5 , -120.  ,   34.65]
+  k successfully Converged
+  ? = [3.88e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 135 =============
+
+Likelihood = -399213.01
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37666.6
+ State 1: minimize success=True, obj = 33566.8
+ State 2: minimize success=True, obj = 44048.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.47, -120.  ,   34.78]
+  k successfully Converged
+  ? = [3.89e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 136 =============
+
+Likelihood = -399211.76
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37736.7
+ State 1: minimize success=True, obj = 33500.1
+ State 2: minimize success=True, obj = 44046.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.44, -120.  ,   34.91]
+  k successfully Converged
+  ? = [3.9e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 137 =============
+
+Likelihood = -399210.47
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37809
+ State 1: minimize success=True, obj = 33431.4
+ State 2: minimize success=True, obj = 44044.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.42, -120.  ,   35.06]
+  k successfully Converged
+  ? = [3.91e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 138 =============
+
+Likelihood = -399209.13
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37883.6
+ State 1: minimize success=True, obj = 33360.5
+ State 2: minimize success=True, obj = 44042.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.39, -120.  ,   35.2 ]
+  k successfully Converged
+  ? = [3.92e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 139 =============
+
+Likelihood = -399207.75
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37960.6
+ State 1: minimize success=True, obj = 33287.4
+ State 2: minimize success=True, obj = 44040
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.36, -120.  ,   35.36]
+  k successfully Converged
+  ? = [3.93e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 140 =============
+
+Likelihood = -399206.31
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38040.3
+ State 1: minimize success=True, obj = 33211.9
+ State 2: minimize success=True, obj = 44037.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.33, -120.  ,   35.52]
+  k successfully Converged
+  ? = [3.94e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 141 =============
+
+Likelihood = -399204.82
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38122.6
+ State 1: minimize success=True, obj = 33133.9
+ State 2: minimize success=True, obj = 44035.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.29, -120.  ,   35.69]
+  k successfully Converged
+  ? = [3.96e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 142 =============
+
+Likelihood = -399203.27
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38207.7
+ State 1: minimize success=True, obj = 33053.4
+ State 2: minimize success=True, obj = 44032.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.26, -120.  ,   35.87]
+  k successfully Converged
+  ? = [3.97e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 143 =============
+
+Likelihood = -399201.66
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38295.7
+ State 1: minimize success=True, obj = 32970.2
+ State 2: minimize success=True, obj = 44030.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.22, -120.  ,   36.06]
+  k successfully Converged
+  ? = [3.99e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 144 =============
+
+Likelihood = -399199.98
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38386.7
+ State 1: minimize success=True, obj = 32884.2
+ State 2: minimize success=True, obj = 44027.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.19, -120.  ,   36.26]
+  k successfully Converged
+  ? = [4.e-01, 1.e-05, 1.e-01]
+
+============= EM iteration 145 =============
+
+Likelihood = -399198.24
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38481
+ State 1: minimize success=True, obj = 32795.2
+ State 2: minimize success=True, obj = 44024.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.15, -120.  ,   36.47]
+  k successfully Converged
+  ? = [4.02e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 146 =============
+
+Likelihood = -399196.43
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38578.6
+ State 1: minimize success=True, obj = 32703.3
+ State 2: minimize success=True, obj = 44021.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.11, -120.  ,   36.68]
+  k successfully Converged
+  ? = [4.03e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 147 =============
+
+Likelihood = -399194.54
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38679.8
+ State 1: minimize success=True, obj = 32608.1
+ State 2: minimize success=True, obj = 44018.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.07, -120.  ,   36.91]
+  k successfully Converged
+  ? = [4.05e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 148 =============
+
+Likelihood = -399192.57
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38784.6
+ State 1: minimize success=True, obj = 32509.5
+ State 2: minimize success=True, obj = 44014.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.03, -120.  ,   37.16]
+  k successfully Converged
+  ? = [4.07e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 149 =============
+
+Likelihood = -399190.52
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38893.4
+ State 1: minimize success=True, obj = 32407.5
+ State 2: minimize success=True, obj = 44011.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.98, -120.  ,   37.41]
+  k successfully Converged
+  ? = [4.09e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 150 =============
+
+Likelihood = -399188.37
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39006.2
+ State 1: minimize success=True, obj = 32301.7
+ State 2: minimize success=True, obj = 44007.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.94, -120.  ,   37.68]
+  k successfully Converged
+  ? = [4.11e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 151 =============
+
+Likelihood = -399186.13
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39123.3
+ State 1: minimize success=True, obj = 32192.1
+ State 2: minimize success=True, obj = 44003.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.89, -120.  ,   37.97]
+  k successfully Converged
+  ? = [4.13e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 152 =============
+
+Likelihood = -399183.79
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39244.9
+ State 1: minimize success=True, obj = 32078.4
+ State 2: minimize success=True, obj = 43999.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.84, -120.  ,   38.27]
+  k successfully Converged
+  ? = [4.15e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 153 =============
+
+Likelihood = -399181.34
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39371.4
+ State 1: minimize success=True, obj = 31960.4
+ State 2: minimize success=True, obj = 43995.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.78, -120.  ,   38.59]
+  k successfully Converged
+  ? = [4.17e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 154 =============
+
+Likelihood = -399178.77
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39502.8
+ State 1: minimize success=True, obj = 31837.9
+ State 2: minimize success=True, obj = 43990.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.73, -120.  ,   38.94]
+  k successfully Converged
+  ? = [4.2e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 155 =============
+
+Likelihood = -399176.07
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39639.6
+ State 1: minimize success=True, obj = 31710.6
+ State 2: minimize success=True, obj = 43986.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.67, -120.  ,   39.3 ]
+  k successfully Converged
+  ? = [4.22e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 156 =============
+
+Likelihood = -399173.24
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39782.2
+ State 1: minimize success=True, obj = 31578.5
+ State 2: minimize success=True, obj = 43980.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.61, -120.  ,   39.69]
+  k successfully Converged
+  ? = [4.25e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 157 =============
+
+Likelihood = -399170.27
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39930.6
+ State 1: minimize success=True, obj = 31440.9
+ State 2: minimize success=True, obj = 43975.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.54, -120.  ,   40.11]
+  k successfully Converged
+  ? = [4.28e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 158 =============
+
+Likelihood = -399167.14
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 40085.4
+ State 1: minimize success=True, obj = 31297.8
+ State 2: minimize success=True, obj = 43969.6
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.47, -120.  ,   40.55]
+  k successfully Converged
+  ? = [4.3e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 159 =============
+
+Likelihood = -399163.84
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 40246.9
+ State 1: minimize success=True, obj = 31148.7
+ State 2: minimize success=True, obj = 43963.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.4 , -120.  ,   41.03]
+  k successfully Converged
+  ? = [4.34e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 160 =============
+
+Likelihood = -399533.47
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 40211.2
+ State 1: minimize success=True, obj = 30542.9
+ State 2: minimize success=True, obj = 44601
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.01, -120.  ,   38.  ]
+  k successfully Converged
+  ? = [4.39e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 161 =============
+
+Likelihood = -399210.81
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 40530.6
+ State 1: minimize success=True, obj = 30479.3
+ State 2: minimize success=True, obj = 44341.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -20.06, -120.  ,   41.88]
+  k successfully Converged
+  ? = [4.39e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 162 =============
+
+Likelihood = -399511.10
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 40700.1
+ State 1: minimize success=True, obj = 29972.7
+ State 2: minimize success=True, obj = 44685.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.07, -120.  ,   39.07]
+  k successfully Converged
+  ? = [4.48e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 163 =============
+
+Likelihood = -399197.06
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41093.5
+ State 1: minimize success=True, obj = 29916.7
+ State 2: minimize success=True, obj = 44355.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -19.85, -120.  ,   43.28]
+  k successfully Converged
+  ? = [4.49e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 164 =============
+
+Likelihood = -399485.78
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41328.4
+ State 1: minimize success=True, obj = 29392.4
+ State 2: minimize success=True, obj = 44655.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.11, -120.  ,   40.99]
+  k successfully Converged
+  ? = [4.59e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 165 =============
+
+Likelihood = -399180.48
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41761.3
+ State 1: minimize success=True, obj = 29309.6
+ State 2: minimize success=True, obj = 44322.8
+
+--- Circular-Gaussian updates ---
+  mu = [ -19.61, -120.  ,   45.37]
+  k successfully Converged
+  ? = [4.61e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 166 =============
+
+Likelihood = -399456.71
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 42053.8
+ State 1: minimize success=True, obj = 28751.2
+ State 2: minimize success=True, obj = 44601.2
+
+--- Circular-Gaussian updates ---
+  mu = [ -21.1 , -120.  ,   43.65]
+  k successfully Converged
+  ? = [4.73e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 167 =============
+
+Likelihood = -399160.73
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 42528.4
+ State 1: minimize success=True, obj = 28631.6
+ State 2: minimize success=True, obj = 44273.9
+
+--- Circular-Gaussian updates ---
+  mu = [ -19.31, -120.  ,   48.19]
+  k successfully Converged
+  ? = [4.76e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 168 =============
+
+Likelihood = -399559.00
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 42405.3
+ State 1: minimize success=True, obj = 28244.9
+ State 2: minimize success=True, obj = 44804.5
+
+--- Circular-Gaussian updates ---
+  mu = [ -12.11, -120.  ,   43.79]
+  k successfully Converged
+  ? = [4.88e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 169 =============
+
+Likelihood = -399154.33
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 43020.7
+ State 1: minimize success=True, obj = 28164.5
+ State 2: minimize success=True, obj = 44279.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -18.02, -120.  ,   49.85]
+  k successfully Converged
+  ? = [4.96e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 170 =============
+
+Likelihood = -399107.58
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 43515.7
+ State 1: minimize success=True, obj = 27960.1
+ State 2: minimize success=True, obj = 44036.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -18.39, -120.  ,   53.22]
+  k successfully Converged
+  ? = [5.04e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 171 =============
+
+Likelihood = -399096.71
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 43947.5
+ State 1: minimize success=True, obj = 27681.2
+ State 2: minimize success=True, obj = 43929.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -18.39, -120.  ,   56.14]
+  k successfully Converged
+  ? = [5.15e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 172 =============
+
+Likelihood = -399531.12
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 43763.1
+ State 1: minimize success=True, obj = 27154.6
+ State 2: minimize success=True, obj = 44663.7
+
+--- Circular-Gaussian updates ---
+  mu = [ -11.24, -120.  ,   53.81]
+  k successfully Converged
+  ? = [5.3e-01, 1.0e-05, 1.0e-01]
+
+============= EM iteration 173 =============
+
+Likelihood = -399115.77
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 44491.3
+ State 1: minimize success=True, obj = 26987.3
+ State 2: minimize success=True, obj = 44137.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -16.96, -120.  ,   60.84]
+  k successfully Converged
+  ? = [5.41e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 174 =============
+
+Likelihood = -399508.07
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 44466.4
+ State 1: minimize success=True, obj = 26482.8
+ State 2: minimize success=True, obj = 44712.3
+
+--- Circular-Gaussian updates ---
+  mu = [ -10.38, -120.  ,   61.18]
+  k successfully Converged
+  ? = [5.58e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 175 =============
+
+Likelihood = -399091.48
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 45351.5
+ State 1: minimize success=True, obj = 26299.7
+ State 2: minimize success=True, obj = 44078.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -16.08, -120.  ,   69.74]
+  k successfully Converged
+  ? = [5.72e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 176 =============
+
+Likelihood = -399479.72
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 45417
+ State 1: minimize success=True, obj = 25750.6
+ State 2: minimize success=True, obj = 44635.9
+
+--- Circular-Gaussian updates ---
+  mu = [  -9.65, -120.  ,   74.48]
+  k successfully Converged
+  ? = [5.95e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 177 =============
+
+Likelihood = -399053.39
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 46502
+ State 1: minimize success=True, obj = 25518.6
+ State 2: minimize success=True, obj = 43917.1
+
+--- Circular-Gaussian updates ---
+  mu = [ -14.91, -120.  ,   85.62]
+  k successfully Converged
+  ? = [6.19e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 178 =============
+
+Likelihood = -399430.98
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 46717.5
+ State 1: minimize success=True, obj = 24889.2
+ State 2: minimize success=True, obj = 44470.4
+
+--- Circular-Gaussian updates ---
+  mu = [  -8.49, -120.  ,   99.76]
+  k successfully Converged
+  ? = [6.56e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 179 =============
+
+Likelihood = -398982.34
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 48202.8
+ State 1: minimize success=True, obj = 24586.2
+ State 2: minimize success=True, obj = 43585
+
+--- Circular-Gaussian updates ---
+  mu = [ -12.62, -120.  ,  114.88]
+  k successfully Converged
+  ? = [7.e-01, 1.e-05, 1.e-01]
+
+============= EM iteration 180 =============
+
+Likelihood = -398872.09
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 49553.6
+ State 1: minimize success=True, obj = 23986.7
+ State 2: minimize success=True, obj = 43185.4
+
+--- Circular-Gaussian updates ---
+  mu = [ -11.56, -120.  ,  128.84]
+  k successfully Converged
+  ? = [7.52e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 181 =============
+
+Likelihood = -398785.19
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 51010.9
+ State 1: minimize success=True, obj = 23211.8
+ State 2: minimize success=True, obj = 42933.4
+
+--- Circular-Gaussian updates ---
+  mu = [  -9.88, -120.  ,  142.41]
+  k successfully Converged
+  ? = [8.14e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 182 =============
+
+Likelihood = -398671.19
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 52666.1
+ State 1: minimize success=True, obj = 22256.9
+ State 2: minimize success=True, obj = 42754.4
+
+--- Circular-Gaussian updates ---
+  mu = [  -7.93, -120.  ,  153.53]
+  k successfully Converged
+  ? = [8.84e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 183 =============
+
+Likelihood = -398527.97
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 54540
+ State 1: minimize success=True, obj = 21096.6
+ State 2: minimize success=True, obj = 42654.7
+
+--- Circular-Gaussian updates ---
+  mu = [  -6.  , -120.  ,  161.85]
+  k successfully Converged
+  ? = [9.63e-01, 1.00e-05, 1.00e-01]
+
+============= EM iteration 184 =============
+
+Likelihood = -398503.43
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 56723.3
+ State 1: minimize success=True, obj = 19211.7
+ State 2: minimize success=True, obj = 42952.1
+
+--- Circular-Gaussian updates ---
+  mu = [  -2.44, -120.  ,  166.05]
+  k successfully Converged
+  ? = [1.06e+00, 1.00e-05, 1.00e-01]
+
+============= EM iteration 185 =============
+
+Likelihood = -398315.48
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 58281.2
+ State 1: minimize success=True, obj = 17357
+ State 2: minimize success=True, obj = 44420.8
+
+--- Circular-Gaussian updates ---
+  mu = [   0.81, -120.  ,  179.35]
+  k successfully Converged
+  ? = [1.2e+00, 1.0e-05, 1.0e-01]
+
+============= EM iteration 186 =============
+
+Likelihood = -397644.52
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 60448.2
+ State 1: minimize success=True, obj = 15011.1
+ State 2: minimize success=True, obj = 46475.8
+
+--- Circular-Gaussian updates ---
+  mu = [   3.16, -120.  , -176.5 ]
+  k successfully Converged
+  ? = [1.42e+00, 1.00e-05, 1.00e-01]
+
+============= EM iteration 187 =============
+
+Likelihood = -397537.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 62448.6
+ State 1: minimize success=True, obj = 12248.8
+ State 2: minimize success=True, obj = 49948.4
+
+--- Circular-Gaussian updates ---
+  mu = [   1.58, -120.  , -177.79]
+  k successfully Converged
+  ? = [1.73e+00, 1.00e-05, 1.00e-01]
+
+============= EM iteration 188 =============
+
+Likelihood = -395669.88
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 62293.9
+ State 1: minimize success=True, obj = 8527.64
+ State 2: minimize success=True, obj = 56446.4
+
+--- Circular-Gaussian updates ---
+  mu = [   3.17,  120.  , -175.26]
+  k successfully Converged
+  ? = [2.29e+00, 1.00e-05, 1.00e-01]
+
+============= EM iteration 189 =============
+
+Likelihood = -391944.76
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 57857.4
+ State 1: minimize success=True, obj = 4712.41
+ State 2: minimize success=True, obj = 65605.2
+
+--- Circular-Gaussian updates ---
+  mu = [   7.28,  120.  , -169.05]
+  k successfully Converged
+  ? = [3.16e+00, 1.00e-05, 1.00e-01]
+
+============= EM iteration 190 =============
+
+Likelihood = -389250.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 52824.1
+ State 1: minimize success=True, obj = 2726.49
+ State 2: minimize success=True, obj = 72177.4
+
+--- Circular-Gaussian updates ---
+  mu = [  10.64,  120.  , -163.82]
+  k successfully Converged
+  ? = [3.97e+00, 1.00e-05, 1.00e-01]
+
+============= EM iteration 191 =============
+
+Likelihood = -388102.92
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 50135.4
+ State 1: minimize success=True, obj = 1924.82
+ State 2: minimize success=True, obj = 75312.9
+
+--- Circular-Gaussian updates ---
+  mu = [  12.39,  120.  , -161.18]
+  k successfully Converged
+  ? = [4.47e+00, 1.00e-05, 1.00e-01]
+
+============= EM iteration 192 =============
+
+Likelihood = -387062.58
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 46942.5
+ State 1: minimize success=True, obj = 1731.73
+ State 2: minimize success=True, obj = 77364
+
+--- Circular-Gaussian updates ---
+  mu = [  16.23,  120.  , -155.23]
+  k successfully Converged
+  ? = [5.e+00, 1.e-05, 1.e-01]
+
+============= EM iteration 193 =============
+
+Likelihood = -387479.05
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 47105.2
+ State 1: minimize success=True, obj = 2211.13
+ State 2: minimize success=True, obj = 75109.6
+
+--- Circular-Gaussian updates ---
+  mu = [  20.2 ,  120.  , -149.17]
+  k successfully Converged
+  ? = [4.71e+00, 1.00e-05, 1.00e-01]
+
+============= EM iteration 194 =============
+
+Likelihood = -388326.79
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 44425.3
+ State 1: minimize success=True, obj = 2704.05
+ State 2: minimize success=True, obj = 75373.3
+
+--- Circular-Gaussian updates ---
+  mu = [  24.46,  120.  , -142.22]
+  k successfully Converged
+  ? = [4.65, 0.04, 0.1 ]
+
+============= EM iteration 195 =============
+
+Likelihood = -387239.19
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 44085.1
+ State 1: minimize success=True, obj = 3446.78
+ State 2: minimize success=True, obj = 74090.8
+
+--- Circular-Gaussian updates ---
+  mu = [  26.51,  120.  , -138.56]
+  k successfully Converged
+  ? = [4.5 , 0.28, 0.1 ]
+
+============= EM iteration 196 =============
+
+Likelihood = -392187.38
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 44796.9
+ State 1: minimize success=True, obj = 10344.3
+ State 2: minimize success=True, obj = 62986.1
+
+--- Circular-Gaussian updates ---
+  mu = [  27.81,  120.  , -127.08]
+  k successfully Converged
+  ? = [4.12, 1.41, 0.1 ]
+
+============= EM iteration 197 =============
+
+Likelihood = -379948.79
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35981.9
+ State 1: minimize success=True, obj = 19777.1
+ State 2: minimize success=True, obj = 59363.1
+
+--- Circular-Gaussian updates ---
+  mu = [  24.87,  120.28, -107.03]
+  k successfully Converged
+  ? = [6.15, 2.41, 0.1 ]
+
+============= EM iteration 198 =============
+
+Likelihood = -386298.65
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 35296.5
+ State 1: minimize success=True, obj = 29527.3
+ State 2: minimize success=True, obj = 47957.2
+
+--- Circular-Gaussian updates ---
+  mu = [ 21.74, 132.88, -93.43]
+  k successfully Converged
+  ? = [6.83, 1.92, 0.1 ]
+
+============= EM iteration 199 =============
+
+Likelihood = -375910.63
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 32880.3
+ State 1: minimize success=True, obj = 27669.4
+ State 2: minimize success=True, obj = 52257.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 23.18, 134.12, -88.23]
+  k successfully Converged
+  ? = [7.79, 2.19, 0.1 ]
+
+============= EM iteration 200 =============
+
+Likelihood = -376352.79
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 31479.8
+ State 1: minimize success=True, obj = 25529.1
+ State 2: minimize success=True, obj = 55198.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 24.13, 133.6 , -87.16]
+  k successfully Converged
+  ? = [8.23, 2.45, 0.1 ]
+
+============= EM iteration 201 =============
+
+Likelihood = -385877.47
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 34841.6
+ State 1: minimize success=True, obj = 28227.1
+ State 2: minimize success=True, obj = 47368.5
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.43, 140.89, -88.66]
+  k successfully Converged
+  ? = [7.21, 2.11, 0.1 ]
+
+============= EM iteration 202 =============
+
+Likelihood = -374668.76
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 37229.6
+ State 1: minimize success=True, obj = 28724.5
+ State 2: minimize success=True, obj = 44460.2
+
+--- Circular-Gaussian updates ---
+  mu = [ 21.74, 145.4 , -90.29]
+  k successfully Converged
+  ? = [6.47, 2.05, 0.1 ]
+
+============= EM iteration 203 =============
+
+Likelihood = -374042.10
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38547.5
+ State 1: minimize success=True, obj = 30300.1
+ State 2: minimize success=True, obj = 41476.9
+
+--- Circular-Gaussian updates ---
+  mu = [ 21.66, 150.9 , -87.65]
+  k successfully Converged
+  ? = [5.96, 1.97, 0.1 ]
+
+============= EM iteration 204 =============
+
+Likelihood = -374839.88
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39758.3
+ State 1: minimize success=True, obj = 30851.8
+ State 2: minimize success=True, obj = 39489
+
+--- Circular-Gaussian updates ---
+  mu = [ 21.63, 154.54, -87.31]
+  k successfully Converged
+  ? = [5.57, 1.93, 0.1 ]
+
+============= EM iteration 205 =============
+
+Likelihood = -373698.25
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 40221.1
+ State 1: minimize success=True, obj = 31469.4
+ State 2: minimize success=True, obj = 39047.5
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.62, 157.5 , -84.22]
+  k successfully Converged
+  ? = [5.36, 1.99, 0.1 ]
+
+============= EM iteration 206 =============
+
+Likelihood = -376399.70
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 40539.6
+ State 1: minimize success=True, obj = 28695.1
+ State 2: minimize success=True, obj = 41083.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.63, 154.58, -89.25]
+  k successfully Converged
+  ? = [5.28, 2.09, 0.1 ]
+
+============= EM iteration 207 =============
+
+Likelihood = -375266.19
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 40264.1
+ State 1: minimize success=True, obj = 27497.9
+ State 2: minimize success=True, obj = 42459.7
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.97, 152.91, -90.07]
+  k successfully Converged
+  ? = [5.29, 2.17, 0.1 ]
+
+============= EM iteration 208 =============
+
+Likelihood = -374790.14
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 40022.8
+ State 1: minimize success=True, obj = 26901.8
+ State 2: minimize success=True, obj = 43314.6
+
+--- Circular-Gaussian updates ---
+  mu = [ 23.24, 151.88, -90.33]
+  k successfully Converged
+  ? = [5.33, 2.22, 0.1 ]
+
+============= EM iteration 209 =============
+
+Likelihood = -374544.60
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39829.3
+ State 1: minimize success=True, obj = 26626.8
+ State 2: minimize success=True, obj = 43847.5
+
+--- Circular-Gaussian updates ---
+  mu = [ 23.4 , 151.18, -90.42]
+  k successfully Converged
+  ? = [5.37, 2.26, 0.1 ]
+
+============= EM iteration 210 =============
+
+Likelihood = -377902.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 40245.5
+ State 1: minimize success=True, obj = 25719.9
+ State 2: minimize success=True, obj = 43931.7
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.67, 149.35, -94.2 ]
+  k successfully Converged
+  ? = [5.27, 2.25, 0.1 ]
+
+============= EM iteration 211 =============
+
+Likelihood = -377064.21
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39855.2
+ State 1: minimize success=True, obj = 25339.7
+ State 2: minimize success=True, obj = 44690.3
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.6 , 147.82, -94.81]
+  k successfully Converged
+  ? = [5.33, 2.28, 0.1 ]
+
+============= EM iteration 212 =============
+
+Likelihood = -376587.88
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39464.7
+ State 1: minimize success=True, obj = 25073
+ State 2: minimize success=True, obj = 45392.9
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.67, 146.59, -95.03]
+  k successfully Converged
+  ? = [5.42, 2.31, 0.1 ]
+
+============= EM iteration 213 =============
+
+Likelihood = -376311.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39158.7
+ State 1: minimize success=True, obj = 24900.1
+ State 2: minimize success=True, obj = 45918.2
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.67, -95.15]
+  k successfully Converged
+  ? = [5.5 , 2.33, 0.1 ]
+
+============= EM iteration 214 =============
+
+Likelihood = -376152.35
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38938.1
+ State 1: minimize success=True, obj = 24798.4
+ State 2: minimize success=True, obj = 46275.5
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.76, 145.02, -95.22]
+  k successfully Converged
+  ? = [5.57, 2.34, 0.1 ]
+
+============= EM iteration 215 =============
+
+Likelihood = -376060.64
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38784
+ State 1: minimize success=True, obj = 24743.8
+ State 2: minimize success=True, obj = 46508.5
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.56, -95.28]
+  k successfully Converged
+  ? = [5.62, 2.34, 0.1 ]
+
+============= EM iteration 216 =============
+
+Likelihood = -383713.37
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41183.6
+ State 1: minimize success=True, obj = 27679.5
+ State 2: minimize success=True, obj = 40245.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.79, 151.26, -95.  ]
+  k successfully Converged
+  ? = [5.11, 2.04, 0.1 ]
+
+============= EM iteration 217 =============
+
+Likelihood = -376973.63
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39782.2
+ State 1: minimize success=True, obj = 25700
+ State 2: minimize success=True, obj = 44126.5
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.09, 148.19, -95.05]
+  k successfully Converged
+  ? = [5.33, 2.18, 0.1 ]
+
+============= EM iteration 218 =============
+
+Likelihood = -376417.35
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39266
+ State 1: minimize success=True, obj = 25150.1
+ State 2: minimize success=True, obj = 45412.7
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.55, 146.43, -95.07]
+  k successfully Converged
+  ? = [5.47, 2.26, 0.1 ]
+
+============= EM iteration 219 =============
+
+Likelihood = -376157.03
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38952.9
+ State 1: minimize success=True, obj = 24882
+ State 2: minimize success=True, obj = 46109.6
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.72, 145.33, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 220 =============
+
+Likelihood = -376036.50
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38764.1
+ State 1: minimize success=True, obj = 24758.1
+ State 2: minimize success=True, obj = 46484.6
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.65, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 221 =============
+
+Likelihood = -383612.90
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41155.7
+ State 1: minimize success=True, obj = 27671.4
+ State 2: minimize success=True, obj = 40270.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.26, -94.98]
+  k successfully Converged
+  ? = [5.11, 2.04, 0.1 ]
+
+============= EM iteration 222 =============
+
+Likelihood = -376943.55
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39755.8
+ State 1: minimize success=True, obj = 25686.5
+ State 2: minimize success=True, obj = 44165.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.15, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 223 =============
+
+Likelihood = -376397.90
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39244.4
+ State 1: minimize success=True, obj = 25138.8
+ State 2: minimize success=True, obj = 45446.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.38, -95.06]
+  k successfully Converged
+  ? = [5.47, 2.26, 0.1 ]
+
+============= EM iteration 224 =============
+
+Likelihood = -376145.03
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38936.7
+ State 1: minimize success=True, obj = 24874.1
+ State 2: minimize success=True, obj = 46135.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.29, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 225 =============
+
+Likelihood = -376028.88
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38752.1
+ State 1: minimize success=True, obj = 24752.9
+ State 2: minimize success=True, obj = 46502.9
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 226 =============
+
+Likelihood = -383600.25
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41147.4
+ State 1: minimize success=True, obj = 27667.9
+ State 2: minimize success=True, obj = 40283.9
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 227 =============
+
+Likelihood = -376937.85
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39749.4
+ State 1: minimize success=True, obj = 25684.3
+ State 2: minimize success=True, obj = 44174.9
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 228 =============
+
+Likelihood = -376394.76
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39239.8
+ State 1: minimize success=True, obj = 25137.4
+ State 2: minimize success=True, obj = 45453.2
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 229 =============
+
+Likelihood = -376143.02
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.4
+ State 1: minimize success=True, obj = 24873.1
+ State 2: minimize success=True, obj = 46139.9
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 230 =============
+
+Likelihood = -376027.81
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38749.8
+ State 1: minimize success=True, obj = 24752.5
+ State 2: minimize success=True, obj = 46505.9
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.61, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 231 =============
+
+Likelihood = -383598.66
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41145.8
+ State 1: minimize success=True, obj = 27667.7
+ State 2: minimize success=True, obj = 40286
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 232 =============
+
+Likelihood = -376937.05
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.2
+ State 1: minimize success=True, obj = 25684.2
+ State 2: minimize success=True, obj = 44176.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 233 =============
+
+Likelihood = -376395.54
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39239.9
+ State 1: minimize success=True, obj = 25138.2
+ State 2: minimize success=True, obj = 45452.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 234 =============
+
+Likelihood = -376143.57
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.7
+ State 1: minimize success=True, obj = 24873.8
+ State 2: minimize success=True, obj = 46139
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 235 =============
+
+Likelihood = -376028.12
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24752.9
+ State 2: minimize success=True, obj = 46505.2
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 236 =============
+
+Likelihood = -383599.21
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41145.9
+ State 1: minimize success=True, obj = 27668
+ State 2: minimize success=True, obj = 40285.5
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 237 =============
+
+Likelihood = -376937.26
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.3
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 238 =============
+
+Likelihood = -376395.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 239 =============
+
+Likelihood = -376143.65
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 240 =============
+
+Likelihood = -376028.16
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 241 =============
+
+Likelihood = -383599.27
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.5
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 242 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 243 =============
+
+Likelihood = -376395.68
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 244 =============
+
+Likelihood = -376143.66
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 245 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 246 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 247 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 248 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 249 =============
+
+Likelihood = -376143.66
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 250 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 251 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 252 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 253 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 254 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 255 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 256 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 257 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 258 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 259 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 260 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 261 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 262 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 263 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 264 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 265 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 266 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 267 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 268 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 269 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 270 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 271 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 272 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 273 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 274 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 275 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 276 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 277 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 278 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 279 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 280 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 281 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 282 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 283 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 284 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 285 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 286 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 287 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 288 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 289 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 290 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 291 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 292 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 293 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 294 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 295 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 296 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 297 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 298 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 299 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 300 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 301 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 302 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 303 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 304 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 305 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 306 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 307 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 308 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 309 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 310 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 311 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 312 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 313 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 314 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 315 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 316 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 317 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 318 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 319 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 320 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 321 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 322 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 323 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 324 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 325 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 326 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 327 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 328 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 329 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 330 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 331 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 332 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 333 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 334 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 335 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 336 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 337 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 338 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 339 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+ State 2: minimize success=True, obj = 46138.8
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.73, 145.28, -95.15]
+  k successfully Converged
+  ? = [5.56, 2.31, 0.1 ]
+
+============= EM iteration 340 =============
+
+Likelihood = -376028.17
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38750.1
+ State 1: minimize success=True, obj = 24753
+ State 2: minimize success=True, obj = 46505.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.78, 144.62, -95.23]
+  k successfully Converged
+  ? = [5.62, 2.33, 0.1 ]
+
+============= EM iteration 341 =============
+
+Likelihood = -383599.28
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 41146
+ State 1: minimize success=True, obj = 27668.1
+ State 2: minimize success=True, obj = 40285.4
+
+--- Circular-Gaussian updates ---
+  mu = [ 20.81, 151.23, -94.98]
+  k successfully Converged
+  ? = [5.12, 2.04, 0.1 ]
+
+============= EM iteration 342 =============
+
+Likelihood = -376937.29
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39748.4
+ State 1: minimize success=True, obj = 25684.4
+ State 2: minimize success=True, obj = 44176
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.11, 148.13, -95.05]
+  k successfully Converged
+  ? = [5.34, 2.18, 0.1 ]
+
+============= EM iteration 343 =============
+
+Likelihood = -376395.69
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 39240.1
+ State 1: minimize success=True, obj = 25138.4
+ State 2: minimize success=True, obj = 45452.1
+
+--- Circular-Gaussian updates ---
+  mu = [ 22.56, 146.37, -95.07]
+  k successfully Converged
+  ? = [5.48, 2.26, 0.1 ]
+
+============= EM iteration 344 =============
+
+Likelihood = -376143.67
+
+--- Skew-t updates ---
+ State 0: minimize success=True, obj = 38933.8
+ State 1: minimize success=True, obj = 24873.9
+---------------------------------------------------------------------------
+KeyboardInterrupt                         Traceback (most recent call last)
+/tmp/ipykernel_12764/1525249193.py in <cell line: 0>()
+----> 1 train_and_plot(X, lengths, config)
+
+14 frames/tmp/ipykernel_12764/2112258420.py in train_and_plot(X, lengths, config, n_iter, random_state, get_model)
+      8     """
+      9     model = CGStHMM(3, config=config, n_iter=n_iter, random_state=random_state, tol=0.001)
+---> 10     model.fit(X, lengths)
+     11     model.plot_distbr()
+     12     model.plot_transmat()
+
+/tmp/ipykernel_12764/324391223.py in fit(self, X, lengths)
+    124             self.E_step(X)
+    125             self.check_convergence()
+--> 126             self.M_step(X)
+    127             if self.converged:
+    128                 print("\n EM Converged!")
+
+/tmp/ipykernel_12764/324391223.py in M_step(self, X)
+    142         M-Step will now begin.
+    143         """
+--> 144         self.update_params(X)
+    145 
+    146     def calculate_current_statistics(self, X) :
+
+/tmp/ipykernel_12764/324391223.py in update_params(self, X)
+    248         for fg_idx in range(self.nf_groups) :
+    249             X_fg = np.squeeze(X[:, self.feature_ids[fg_idx]])
+--> 250             self.Distributions[fg_idx].update_params(X = X_fg,
+    251                                                      gamma = self.gamma,
+    252                                                      params = self.update_params_strings[fg_idx],
+
+/tmp/ipykernel_12764/2557644573.py in update_params(self, X, gamma, params, tied, a_max, b_max, special)
+    291                 )
+    292                 #### Mininize OBJECTIVE #####
+--> 293                 res = minimize(
+    294                     obj_fun_h,
+    295                     x0,
+
+/usr/local/lib/python3.12/dist-packages/scipy/optimize/_minimize.py in minimize(fun, x0, args, method, jac, hess, hessp, bounds, constraints, tol, callback, options)
+    782                                  **options)
+    783     elif meth == 'l-bfgs-b':
+--> 784         res = _minimize_lbfgsb(fun, x0, args, jac, bounds,
+    785                                callback=callback, **options)
+    786     elif meth == 'tnc':
+
+/usr/local/lib/python3.12/dist-packages/scipy/optimize/_lbfgsb_py.py in _minimize_lbfgsb(fun, x0, args, jac, bounds, disp, maxcor, ftol, gtol, eps, maxfun, maxiter, iprint, callback, maxls, finite_diff_rel_step, workers, **unknown_options)
+    467             # until the completion of the current minimization iteration.
+    468             # Overwrite f and g:
+--> 469             f, g = func_and_grad(x)
+    470         elif task[0] == 1:
+    471             # new iteration
+
+/usr/local/lib/python3.12/dist-packages/scipy/optimize/_differentiable_functions.py in fun_and_grad(self, x)
+    401         if not np.array_equal(x, self.x):
+    402             self._update_x(x)
+--> 403         self._update_fun()
+    404         self._update_grad()
+    405         return self.f, self.g
+
+/usr/local/lib/python3.12/dist-packages/scipy/optimize/_differentiable_functions.py in _update_fun(self)
+    351     def _update_fun(self):
+    352         if not self.f_updated:
+--> 353             fx = self._wrapped_fun(self.x)
+    354             self._nfev += 1
+    355             if fx < self._lowest_f:
+
+/usr/local/lib/python3.12/dist-packages/scipy/_lib/_util.py in __call__(self, x)
+    588         # Send a copy because the user may overwrite it.
+    589         # The user of this class might want `x` to remain unchanged.
+--> 590         fx = self.f(np.copy(x), *self.args)
+    591         self.nfev += 1
+    592 
+
+/usr/local/lib/python3.12/dist-packages/scipy/optimize/_optimize.py in __call__(self, x, *args)
+     78     def __call__(self, x, *args):
+     79         """ returns the function value """
+---> 80         self._compute_if_needed(x, *args)
+     81         return self._value
+     82 
+
+/usr/local/lib/python3.12/dist-packages/scipy/optimize/_optimize.py in _compute_if_needed(self, x, *args)
+     72         if not np.all(x == self.x) or self._value is None or self.jac is None:
+     73             self.x = np.asarray(x).copy()
+---> 74             fg = self.fun(x, *args)
+     75             self.jac = fg[1]
+     76             self._value = fg[0]
+
+/tmp/ipykernel_12764/2557644573.py in obj_fun_h(x)
+    417                 'params': params
+    418             }
+--> 419             loss, grad = self.objective_function_h(**required_args)
+    420             # include L2 priors for a, b in the objective function if given in special
+    421             if isinstance(special, dict) and 'a' in params and 'b' in params:
+
+/tmp/ipykernel_12764/2557644573.py in objective_function_h(self, a, b, loc, scale, X, h, params)
+    359         grad: ndarray( ,'abls') gradient of objective function wrt params
+    360         """
+--> 361         log_prob , grad_log_prob = self.batched_grad_log_pdf(X, a, b, loc, scale, params = params)
+    362         return - (self.gamma[:, h] @ log_prob) , - (self.gamma[:, h] @ grad_log_prob)
+    363 
+
+/tmp/ipykernel_12764/2557644573.py in batched_grad_log_pdf(self, X, a, b, loc, scale, params)
+    217         # -------- log-pdf terms (reuse wherever possible) --------
+    218         term1 = (a + 0.5) * np.log1p(term0)
+--> 219         term2 = (b + 0.5) * np.log1p(-term0)
+    220         term3 = -(a + b - 1) * np.log(2)
+    221         term4 = -0.5 * np.log(a + b)
+
+KeyboardInterrupt:

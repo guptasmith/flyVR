@@ -1,0 +1,53 @@
+* Fly 362
+Fly Num: fly362, Age: 5, Exp Time: 2025-11-04 14:07:00
+[[../behavioral_data/fly362/summary.png]]
+#+ATTR_HTML: :width 50%
+[[../behavioral_data/fly362/radial_displacement_violin.png]]
+* Fly 363
+Fly Num: fly363, Age: 5, Exp Time: 2025-11-04 16:59:00
+[[../behavioral_data/fly363/summary.png]]
+#+ATTR_HTML: :width 50%
+[[../behavioral_data/fly363/radial_displacement_violin.png]]
+* Fly 364
+Fly Num: fly364, Age: 4, Exp Time: 2025-11-05 14:33:00
+[[../behavioral_data/fly364/summary.png]]
+#+ATTR_HTML: :width 50%
+[[../behavioral_data/fly364/radial_displacement_violin.png]]
+* Fly365
+Fly Num: fly365, Age: 3, Exp Time: 2025-11-06 11:31:00
+[[../behavioral_data/fly365/summary.png]]
+#+ATTR_HTML: :width 50%
+[[../behavioral_data/fly365/radial_displacement_violin.png]]
+* Fly366
+Fly Num: fly366, Age: 3, Exp Time: 2025-11-06 14:48:00
+[[../behavioral_data/fly366/summary.png]]
+* Fly368
+Fly Num: fly368, Age: 3, Exp Time: 2025-11-06 18:35:00
+[[../behavioral_data/fly368/summary.png]]
+* Fly370
+Fly Num: fly370, Age: 4, Exp Time: 2025-11-10 10:21:00
+[[../behavioral_data/fly370/summary.png]]
+* Fly374
+Fly Num: fly374, Age: 5, Exp Time: 2025-11-12 17:19:00
+[[../behavioral_data/fly374/summary.png]]
+* Fly375
+Fly Num: fly375, Age: 3, Exp Time: 2025-11-13 12:28:00
+[[../behavioral_data/fly375/summary.png]]
+* Fly376
+Fly Num: fly376, Age: 3, Exp Time: 2025-11-13 15:53:00
+[[../behavioral_data/fly376/summary.png]]
+* Fly377
+Fly Num: fly377, Age: 4, Exp Time: 2025-11-14 14:18:00
+[[../behavioral_data/fly377/summary.png]]
+* Fly380
+Fly Num: fly380, Age: 5, Exp Time: 2025-11-17 16:09:00
+[[../behavioral_data/fly380/summary.png]]
+* Fly381
+Fly Num: fly381, Age: 4, Exp Time: 2025-11-19 12:56:00
+[[../behavioral_data/fly381/summary.png]]
+* Fly383
+Fly Num: fly383, Age: 5, Exp Time: 2025-11-20 12:42:00
+[[../behavioral_data/fly383/summary.png]]
+* Fly384
+Fly Num: fly384, Age: 5, Exp Time: 2025-11-20 15:30:00
+[[../behavioral_data/fly384/summary.png]]

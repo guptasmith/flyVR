@@ -1,0 +1,925 @@
+#+OPTIONS: num:nil toc:nil
+
+* Fly 1
+[[../Data/fly1/summary.png]]
+
+* Fly 3
+[[../Data/fly3/summary.png]]
+
+* Fly 4
+[[../Data/fly4/summary.png]]
+
+* Fly 5
+[[../Data/fly5/summary.png]]
+
+* Fly 6
+[[../Data/fly6/summary.png]]
+
+* Fly 7
+[[../Data/fly7/summary.png]]
+
+* Fly 8
+[[../Data/fly8/summary.png]]
+
+* Fly 9
+[[../Data/fly9/summary.png]]
+
+* Fly 11
+[[../Data/fly11/summary.png]]
+
+* Fly 12
+[[../Data/fly12/summary.png]]
+
+* Fly 13
+[[../Data/fly13/summary.png]]
+
+* Fly 14
+[[../Data/fly14/summary.png]]
+
+* Fly 15
+[[../Data/fly15/summary.png]]
+
+* Fly 16
+[[../Data/fly16/summary.png]]
+
+* Fly 17
+[[../Data/fly17/summary.png]]
+
+* Fly 18
+[[../Data/fly18/summary.png]]
+
+* Fly 19
+[[../Data/fly19/summary.png]]
+
+* Fly 20
+[[../Data/fly20/summary.png]]
+
+* Fly 21
+[[../Data/fly21/summary.png]]
+
+* Fly 22
+[[../Data/fly22/summary.png]]
+
+* Fly 23
+[[../Data/fly23/summary.png]]
+
+* Fly 24
+[[../Data/fly24/summary.png]]
+
+* Fly 25
+[[../Data/fly25/summary.png]]
+
+* Fly 26
+[[../Data/fly26/summary.png]]
+
+* Fly 27
+[[../Data/fly27/summary.png]]
+
+* Fly 29
+[[../Data/fly29/summary.png]]
+
+* Fly 30
+[[../Data/fly30/summary.png]]
+
+* Fly 30 (food odor)
+[[../Data/fly30/summary2.png]]
+
+* Fly 31
+[[../Data/fly31/summary.png]]
+
+* Fly 33
+[[../Data/fly33/summary.png]]
+
+* Fly 33 (after flushing)
+[[../Data/fly33/summary2.png]]
+
+* Fly 33 (after removing connector)
+[[../Data/fly33/summary3.png]]
+
+* Fly 33 (after putting back the connector)
+[[../Data/fly33/summary4.png]]
+
+* Fly 34
+- Fly not mounted correctly. Aborted experiment.
+
+* Fly 35
+- With connector
+[[../Data/fly35/summary.png]]
+Fly was not active, did not do without connector.
+
+* Fly 36
+- With connector
+[[../Data/fly36/summary.png]]
+- Without connector
+[[../Data/fly36/summary2.png]]
+
+* Fly 37
+- Without connector
+[[../Data/fly37/summary.png]]
+- Pin connecting to odor manifold was loose, aborted the experiment.
+
+* Fly 38
+- Without connector
+[[../Data/fly38/summary.png]]
+- With connector
+[[../Data/fly38/summary2.png]]
+- Without connector
+[[../Data/fly38/summary3.png]]
+- With connector
+[[../Data/fly38/summary4.png]]
+
+* Fly 39
+* Odor manifold & connector
+- There might be contamination in odor manifold and connector.
+#+attr_html: :width 500px  
+[[./figures/pics/odor_manifold.jpg]]
+#+attr_html: :width 500px
+[[./figures/pics/odor_background_connector.jpg]]
+
+* Odor manifold updated
+#+attr_html: :width 500px  
+[[./figures/pics/odor_manifold_updated.jpg]]
+
+* Fly 42
+[[../Data/fly42/summary.png]]
+
+* Fly 43
+[[../Data/fly43/summary.png]]
+
+* Fly 44
+[[../Data/fly44/summary.png]]
+
+* Fly 45
+[[../Data/fly45/summary.png]]
+
+* Fly 46
+[[../Data/fly46/summary.png]]
+
+* Fly 47
+[[../Data/fly47/summary.png]]
+
+* Fly 48
+[[../Data/fly48/summary.png]]
+
+* Fly 49
+[[../Data/fly49/summary.png]]
+
+* Fly 50
+[[../Data/fly50/summary.png]]
+
+- Connected the odor bottle directly without manifold
+[[../Data/fly50/summary2.png]]
+
+* Fly 51
+[[../Data/fly51/summary.png]]
+
+* Fly 52
+[[../Data/fly52/summary.png]]
+
+* Fly 53
+[[../Data/fly53/summary.png]]
+
+* Fly 54
+- Fly taken from Arjit
+- Direct odor bottle
+[[../Data/fly54/summary.png]]
+- Odor via manifold
+[[../Data/fly54/summary2.png]]
+
+* Odor Manifold Update
+#+attr_html: :width 500px  
+[[./figures/pics/odor_manifold_240916.jpg]]
+
+* Fly 58
+[[../Data/fly58/summary.png]]
+
+* Fly 60
+[[../Data/fly60/summary.png]]
+
+* Fly 61
+[[../Data/fly61/summary.png]]
+
+* Fly 62
+[[../Data/fly62/summary.png]]
+
+* Fly 63
+[[../Data/fly63/summary.png]]
+
+* Fly 64
+[[../Data/fly64/summary.png]]
+
+* Fly 73
+- Fly walking too fast for arena length of 100 mm.
+[[../Data/fly73/summary.png]]
+
+- Increasing the arena length to 500 mm.
+[[../Data/fly73/summary2.png]]
+
+* Fly 83
+- Arena length: 500mm | Odor pattern: Linear
+[[../Data/fly83/summary.png]]
+
+- Arena length: 500mm | Odor pattern: Log
+[[../Data/fly84/summary.png]]
+
+* Fly 85
+- Arena length: 500mm | Odor pattern: Log
+[[../Data/fly85/summary.png]]
+
+- Arena length: 500mm | Odor pattern: Linear
+[[../Data/fly86/summary.png]]
+
+* Fly 90
+- 1 Hz pulse, 299 mm arena length, 5 minutes trial duration
+[[../Data/fly90/summary.png]]
+
+* Fly 91
+[[../Data/fly91/summary.png]]
+
+* Fly 92
+[[../Data/fly92/summary.png]]
+
+* Fly 93
+[[../Data/fly93/summary.png]]
+
+* Fly 94
+[[../Data/fly94/summary.png]]
+
+* Fly 95
+[[../Data/fly95/summary.png]]
+
+* Fly 97
+[[../Data/fly97/summary.png]]
+
+* Fly 98
+[[../Data/fly98/summary.png]]
+
+* Fly 101
+[[../Data/fly101/summary.png]]
+
+* Fly 102
+[[../Data/fly102/summary.png]]
+
+* Fly 105
+[[../Data/fly105/summary.png]]
+
+* Fly 108
+[[../Data/fly108/summary.png]]
+
+* Fly 109
+[[../Data/fly109/summary.png]]
+
+* Fly 111
+Fly activity is too high (24 1/2 hrs. starved). First two blocks are with 300mm arena length, while the other three blocks are with 500mm arena length.
+[[../Data/fly111/summary.png]]
+
+* Fly 114
+Fly activity seemed too high, uesd 500mm arena size for first block. The responses were aversive for IAA block, so changed the arena length to 300mm for rest of the blocks. Aversive responses for IAA in the second block but attractive for the third block.
+[[../Data/fly114/summary.png]]
+
+
+* Fly 119
+[[../Data/fly119/summary.png]]
+
+* Fly 120
+[[../Data/fly120/summary.png]]
+
+* Fly 125
+[[../Data/fly125/summary.png]]
+
+* Fly 126
+Fly activity seems to be too low in the first 4 blocks. Left the fly for two hours, the activity seems to be high in the 4 blocks after this.
+[[../Data/fly126/summary.png]]
+
+* Fly 128
+[[../Data/fly128/summary.png]]
+
+* Fly 130
+- Fly is 48 hrs starved. The activity is high, but the behavior seems to have high variability.
+[[../Data/fly130/summary.png]]
+
+* Fly 131
+- Fly mostly rotating the ball in the first block. The mounting of the fly was corrected after this and the activity increased with more straight trajectories.
+[[../Data/fly131/summary.png]]
+
+* Fly 134
+- Fly activity was too high in the first block. Changed arena size from 300 to 500 for the other blocks.
+ Activity loss in third block, left the fly for an hour. No activity in fourth block too, but activity returned in fifth block and after.
+[[../Data/fly134/summary.png]]
+
+* Fly 135
+[[../Data/fly135/summary.png]]
+
+* Fly 136
+[[../Data/fly136/summary.png]]
+
+* Fly 137
+[[../Data/fly137/summary.png]]
+
+* Fly 138
+[[../Data/fly138/summary.png]]
+
+* Fly 139
+[[../Data/fly139/summary.png]]
+
+* Fly 140
+[[../Data/fly140/summary.png]]
+
+* Fly 141
+[[../Data/fly141/summary.png]]
+
+* Fly 142
+[[../Data/fly142/summary.png]]
+
+* Fly 143
+[[../Data/fly143/summary.png]]
+
+* Fly 144
+[[../Data/fly144/summary.png]]
+
+* Fly 146
+[[../Data/fly146/summary.png]]
+
+* Fly 147
+[[../Data/fly147/summary.png]]
+
+* Fly 148
+[[../Data/fly148/summary.png]]
+
+* Fly 150
+[[../Data/fly150/summary.png]]
+
+* Fly 153
+[[../Data/fly153/summary.png]]
+
+* Fly starvation lit review
+** @article{marquis22_locom_olfac,
+  author =	 {Michael Marquis and Rachel I. Wilson},
+  title =	 {Locomotor and Olfactory Responses in Dopamine
+                  Neurons of the Drosophila Superior-Lateral Brain},
+  journal =	 {Current Biology},
+  volume =	 32,
+  number =	 24,
+  pages =	 {5406-5414.e5},
+  year =	 2022,
+  doi =		 {10.1016/j.cub.2022.11.008},
+  url =		 {http://dx.doi.org/10.1016/j.cub.2022.11.008},
+  DATE_ADDED =	 {Thu Feb 9 21:38:27 2023},
+}
+"All experiments were performed on female flies 12-24 hours (for electrophysiology) or 24-48 hours (for imaging) post-eclosion, except
+for a small number of imaging experiments which used slightly older flies (48-96 hours post-eclosion). In some imaging experiments
+(4 of 8 PPM1/2-1 experiments and 19 of 48 PPL2-3 experiments), flies were deprived of food (but not water) for 12-24 hours prior to
+the experiment to promote walking behavior."
+
+** @article{alvarez-salvado18_elemen_sensor,
+  author =	 {Efr{\'e}n {\'A}lvarez-Salvado and Angela M Licata
+                  and Erin G Connor and Margaret K McHugh and Benjamin
+                  MN King and Nicholas Stavropoulos and Jonathan D
+                  Victor and John P Crimaldi and Katherine I Nagel},
+  title =	 {Elementary Sensory-Motor Transformations Underlying
+                  Olfactory Navigation in Walking Fruit-Flies},
+  journal =	 {eLife},
+  volume =	 7,
+  number =	 {nil},
+  pages =	 {nil},
+  year =	 2018,
+  doi =		 {10.7554/elife.37815},
+  url =		 {https://doi.org/10.7554/elife.37815},
+  DATE_ADDED =	 {Wed Feb 24 12:11:30 2021},
+}
+"Prior to the experiments, flies were starved for 5 hr in an empty transparent polystyrene vial with a small piece of
+paper soaked in distilled water to humidify the air."
+
+
+
+* Fly 154
+[[../Data/fly154/summary.png]]
+
+* Fly 155
+[[../Data/fly155/summary.png]]
+
+* Fly 156
+[[../Data/Fly156/summary.png]]
+
+* Fly 157
+[[../Data/fly157/summary.png]]
+
+* Fly 158
+[[../Data/fly158/summary.png]]
+
+* Fly 159
+[[../Data/fly159/summary.png]]
+
+* Fly 160
+[[../Data/fly160/summary.png]]
+
+* Fly 161
+[[../Data/fly161/summary.png]]
+
+* Fly 162
+[[../Data/fly162/summary.png]]
+
+* Fly 163 | Starv - 17:18
+[[../Data/fly163/summary.png]]
+
+* Fly 164 | Starv - 12:17
+[[../Data/fly164/summary.png]]
+
+* Fly 165 | Starv - 17:13
+[[../Data/fly165/summary.png]]
+
+* Fly 166 | Starv - 17:47
+[[../Data/fly166/summary.png]]
+
+* Fly 167 | Starv - 16:47
+[[../Data/fly167/summary.png]]
+
+* Fly 169 | Starv - 17:57
+[[../Data/fly169/summary.png]]
+
+* Fly 170 | Starv - 21:54
+[[../Data/fly170/summary.png]]
+
+* Fly 171 | Starv - 11:25
+[[../Data/fly171/summary.png]]
+
+* Fly 172
+[[../Data/fly172/summary.png]]
+
+* Fly 173 | Starv - 10:49
+[[../Data/fly173/summary.png]]
+
+* Fly 174 | Starv - 19:49
+[[../Data/fly174/summary.png]]
+
+* Fly 176 | Starv - 10:19
+[[../Data/fly176/summary.png]]
+
+* Fly 177 | Starv - 15:21
+[[../Data/fly177/summary.png]]
+
+* Fly 178 | Starv - 18:22
+[[../Data/fly178/summary.png]]
+
+* Fly 179 | Starv - 21:48
+[[../Data/fly179/summary.png]]
+
+* Fly 180 | Starv - 16:00
+[[../Data/fly180/summary.png]]
+
+* Fly 181 | Starv - 00:20
+[[../Data/fly181/summary.png]]
+
+* Fly 182 | Starv - 13:48
+[[../Data/fly182/summary.png]]
+
+* Fly 183 | Starv - 19:29
+[[../Data/fly183/summary.png]]
+
+* Fly 184 | Starv - 21:07
+[[../Data/fly184/summary.png]]
+
+* Fly 185 | Starv 23:36
+[[../Data/fly185/summary.png]]
+
+* Fly 186 | Starv 25:50
+[[../Data/fly186/summary.png]]
+
+* Fly 187 | Starv 17:41
+[[../Data/fly187/summary.png]]
+
+* Fly 203 | Starv 20:01
+[[../Data/fly203/summary.png]]
+
+* Fly 204 | Starv 22:48
+[[../Data/fly204/summary.png]]
+
+* Fly 223
+[[../Data/fly223/summary.png]]
+
+
+* Fly 224
+[[../Data/fly224/summary.png]]
+
+* Fly 226
+[[../Data/fly226/summary.png]]
+
+* Fly 227
+[[../Data/fly227/summary.png]]
+
+* Fly 228
+[[../Data/fly228/summary.png]]
+
+* Fly 230
+[[../Data/fly230/summary.png]]
+
+* Fly 233
+[[../Data/fly233/summary.png]]
+
+* Fly 235
+[[../Data/fly235/summary.png]]
+
+Recording IAA for 10 minutes continuously,
+[[../Data/fly235/summary3.png]]
+
+* Fly 236
+Fly left for 2 hours on the ball after first two blocks, activity not so good in the third block too.
+[[../Data/fly236/summary.png]]
+Switched to 15 minutes continuous IAA trial
+[[../Data/fly236/summary2.png]]
+[[../Data/fly236/summary3.png]]
+[[../Data/fly236/summary4.png]]
+
+* Fly 237
+[[../Data/fly237/summary.png]]
+[[../Data/fly237/summary2.png]]
+
+* Fly 238
+[[../Data/fly238/summary.png]]
+[[../Data/fly238/summary2.png]]
+[[../Data/fly238/summary3.png]]
+[[../Data/fly238/summary4.png]]
+
+Left the fly for 3 hours on the ball
+[[../Data/fly238/summary5.png]]
+[[../Data/fly238/summary6.png]]
+[[../Data/fly238/summary7.png]]
+[[../Data/fly238/summary8.png]]
+
+* Fly 239
+[[../Data/fly239/summary.png]]
+[[../Data/fly239/summary2.png]]
+[[../Data/fly239/summary3.png]]
+[[../Data/fly239/summary4.png]]
+
+* Fly 240
+[[../Data/fly240/summary.png]]
+[[../Data/fly240/summary2.png]]
+[[../Data/fly240/summary3.png]]
+[[../Data/fly240/summary4.png]]
+[[../Data/fly240/summary5.png]]
+[[../Data/fly240/summary6.png]]
+
+* Fly 241
+[[../Data/fly241/summary.png]]
+[[../Data/fly241/summary2.png]]
+[[../Data/fly241/summary3.png]]
+[[../Data/fly241/summary4.png]]
+
+* Fly 250
+[[../Data/fly250/summary2.png]]
+[[../Data/fly250/summary3.png]]
+[[../Data/fly250/summary4.png]]
+[[../Data/fly250/summary5.png]]
+
+* Fly 251
+[[../Data/fly251/summary.png]]
+[[../Data/fly251/summary2.png]]
+
+* Fly 252
+[[../Data/fly252/summary.png]]
+[[../Data/fly252/summary2.png]]
+
+* Fly 253
+[[../Data/fly253/summary.png]]
+[[../Data/fly253/summary2.png]]
+[[../Data/fly253/summary3.png]]
+[[../Data/fly253/summary4.png]]
+[[../Data/fly253/summary5.png]]
+
+* Fly 254
+[[../Data/fly254/summary.png]]
+[[../Data/fly254/summary2.png]]
+[[../Data/fly254/summary3.png]]
+
+* Fly 255
+[[../Data/fly255/summary.png]]
+[[../Data/fly255/summary2.png]]
+[[../Data/fly255/summary3.png]]
+[[../Data/fly255/summary4.png]]
+
+* Fly 256
+[[../Data/fly256/summary.png]]
+[[../Data/fly256/summary2.png]]
+[[../Data/fly256/summary3.png]]
+
+* Fly 257
+[[../Data/fly257/summary.png]]
+
+* Fly 258
+[[../Data/fly258/summary.png]]
+
+* Fly 259
+[[../Data/fly259/summary.png]]
+
+* Fly 260
+[[../Data/fly260/summary.png]]
+
+* Fly 261
+[[../Data/fly261/summary.png]]
+
+* Fly 262
+[[../Data/fly262/summary.png]]
+
+* Fly 263
+[[../Data/fly263/summary.png]]
+
+* Fly 264
+[[../Data/fly264/summary.png]]
+
+* Fly 265
+[[../Data/fly265/summary.png]]
+
+* Fly 266
+[[../Data/fly266/summary.png]]
+
+* Fly 267
+[[../Data/fly267/summary.png]]
+
+* Fly 268
+[[../Data/fly268/summary.png]]
+
+* Fly 269
+[[../Data/fly269/summary.png]]
+
+* Fly 270
+[[../Data/fly270/summary.png]]
+
+* Fed fly data
+
+* Fly 271
+[[../Data/fly271/summary.png]]
+
+* Fly 272
+[[../Data/fly272/summary.png]]
+
+* Fly 273
+[[../Data/fly273/summary.png]]
+
+* Fly 274
+[[../Data/fly274/summary.png]]
+
+* Fly 275
+[[../Data/fly275/summary.png]]
+
+* Fly 277
+[[../Data/fly277/summary.png]]
+
+* Radial
+
+* Fly 285
+[[../Data/fly285/summary.png]]
+
+* Fly 286
+[[../Data/fly286/summary.png]]
+
+* Fly 287
+[[../Data/fly287/summary.png]]
+
+* Fly 289
+[[../Data/fly289/summary.png]]
+
+* Fly 290
+[[../Data/fly290/summary.png]]
+
+* Fly 291
+[[../Data/fly291/summary.png]]
+
+* Fly 292
+[[../Data/fly292/summary.png]]
+
+* Fly 294
+[[../Data/fly294/summary.png]]
+
+* Fly 297
+[[../Data/fly297/summary.png]]
+
+* Changed ACV Vial
+
+* Fly 308
+Fly Num: fly308, Age: 5, Exp Time: 2025-07-30 16:25:00, B Sp: 5.96, B AngSp: 51.94, B Dist: 663.93, O Sp: 11.38, O AngSp: 72.24, O Dist: 2412.17, Label: Good
+
+[[../Data/fly308/summary.png]]
+
+* Fly 310
+Fly Num: fly310, Age: 5, Exp Time: 2025-07-30 21:32:00, B Sp: 7.5, B AngSp: 85.48, B Dist: 2137.52, O Sp: 9.54, O AngSp: 50.74, O Dist: 4573.59, Label: Good
+
+[[../Data/fly310/summary.png]]
+
+* Fly 311
+Fly Num: fly311, Age: 7, Exp Time: 2025-07-31 15:25:00, B Sp: 8.65, B AngSp: 118.43, B Dist: 3761.32, O Sp: 8.42, O AngSp: 69.18, O Dist: 3524.89, Label: Good
+
+[[../Data/fly311/summary.png]]
+
+* Fly 312
+Fly Num: fly312, Age: 7, Exp Time: 2025-07-31 17:07:00, B Sp: 5.69, B AngSp: 61.58, B Dist: 1474.01, O Sp: 8.1, O AngSp: 89.56, O Dist: 2190.21, Label: Bad
+
+[[../Data/fly312/summary.png]]
+
+* Fly 313
+Fly Num: fly313, Age: 7, Exp Time: 2025-07-31 18:43:00, B Sp: 14.29, B AngSp: 102.55, B Dist: 4853.51, O Sp: 14.38, O AngSp: 112.78, O Dist: 4433.59, Label: Good
+
+[[../Data/fly313/summary.png]]
+
+* Fly 314
+Fly Num: fly314, Age: 4, Exp Time: 2025-08-04 21:23:00, B Sp: 7.47, B AngSp: 105.46, B Dist: 2253.47, O Sp: 8.55, O AngSp: 46.17, O Dist: 3031.12, Label: Good
+
+[[../Data/fly314/summary.png]]
+
+* Fly 316
+Fly Num: fly316, Age: 4, Exp Time: 2025-08-04 22:59:00, B Sp: 10.58, B AngSp: 78.15, B Dist: 3308.71, O Sp: 11.59, O AngSp: 46.14, O Dist: 5479.6, Label: Good
+
+[[../Data/fly316/summary.png]]
+
+* Fly 318
+Fly Num: fly318, Age: 6, Exp Time: 2025-09-01 17:31:00, B Sp: 5.19, B AngSp: 128.09, B Dist: 2161.38, O Sp: 5.16, O AngSp: 80.81, O Dist: 2401.24, Label: Good
+
+[[../Data/fly318/summary.png]]
+
+* Fly 320
+Fly Num: fly320, Age: 6, Exp Time: 2025-09-01 18:58:00, B Sp: 7.82, B AngSp: 55.63, B Dist: 1743.03, O Sp: 9.94, O AngSp: 78.01, O Dist: 2723.86, Label: Good
+
+[[../Data/fly320/summary.png]]
+ 
+* Fly 321
+Fly Num: fly321, Age: 6, Exp Time: 2025-09-03 18:24:00, B Sp: 12.11, B AngSp: 138.74, B Dist: 3602.6, O Sp: 16.39, O AngSp: 86.64, O Dist: 8864.3, Label: Good
+
+[[../Data/fly321/summary.png]]
+ 
+* Fly 322
+Fly Num: fly322, Age: 4, Exp Time: 2025-09-06 22:41:00, B Sp: 8.6, B AngSp: 111.9, B Dist: 2540.06, O Sp: 7.59, O AngSp: 117.93, O Dist: 2780.14, Label: Good
+
+[[../Data/fly322/summary.png]]
+ 
+* Fly 323
+Fly Num: fly323, Age: 4, Exp Time: 2025-09-08 16:42:00, B Sp: 6.57, B AngSp: 75.88, B Dist: 1476.81, O Sp: 10.27, O AngSp: 91.72, O Dist: 3441.06, Label: Good
+
+[[../Data/fly323/summary.png]]
+ 
+* Fly 324
+Fly Num: fly324, Age: 4, Exp Time: 2025-09-08 18:53:00, B Sp: 5.69, B AngSp: 153.33, B Dist: 1837.84, O Sp: 5.04, O AngSp: 155.7, O Dist: 2278.32, Label: Good
+
+[[../Data/fly324/summary.png]]
+ 
+* Fly 326
+Fly Num: fly326, Age: 4, Exp Time: 2025-09-09 13:41:00, B Sp: 3.92, B AngSp: 82.46, B Dist: 1015.85, O Sp: 4.44, O AngSp: 66.9, O Dist: 1026.98, Label: Bad
+
+[[../Data/fly326/summary.png]]
+ 
+* Fly 327
+Fly Num: fly327, Age: 4, Exp Time: 2025-09-09 15:35:00, B Sp: 2.66, B AngSp: 49.63, B Dist: 686.3, O Sp: 3.29, O AngSp: 48.75, O Dist: 813.06, Label: Bad
+
+[[../Data/fly327/summary.png]]
+ 
+* Fly 328
+[[../Data/fly328/summary.png]]
+ 
+* Fly 329
+Fly Num: fly329, Age: 3, Exp Time: 2025-09-11 16:10:00, B Sp: 9.53, B AngSp: 106.78, B Dist: 4559.38, O Sp: 8.58, O AngSp: 76.68, O Dist: 3204.77, Label: Good
+[[../Data/fly329/summary.png]]
+ 
+* Fly 330
+[[../Data/fly330/summary.png]]
+ 
+* Fly 331
+Fly Num: fly331, Age: 3, Exp Time: 2025-09-11 18:43:00, B Sp: 5.16, B AngSp: 75.29, B Dist: 978.72, O Sp: 4.88, O AngSp: 76.94, O Dist: 1077.85, Label: Bad
+
+[[../Data/fly331/summary.png]]
+ 
+* Fly 332
+Fly Num: fly332, Age: 5, Exp Time: 2025-09-13 17:47:00, B Sp: 4.41, B AngSp: 114.55, B Dist: 1177.46, O Sp: 5.5, O AngSp: 136.51, O Dist: 2002.3, Label: Bad
+
+[[../Data/fly332/summary.png]]
+ 
+* Fly 333
+Fly Num: fly333, Age: 5, Exp Time: 2025-09-13 20:31:00, B Sp: 5.12, B AngSp: 50.93, B Dist: 831.97, O Sp: 3.26, O AngSp: 52.28, O Dist: 881.37, Label: Bad
+
+[[../Data/fly333/summary.png]]
+ 
+* Fly 334
+Fly Num: fly334, Age: 4, Exp Time: 2025-09-13 22:37:00, B Sp: 3.88, B AngSp: 93.92, B Dist: 1109.19, O Sp: 5.09, O AngSp: 86.0, O Dist: 1241.46, Label: Bad
+
+[[../Data/fly334/summary.png]]
+ 
+* Filter Design
+#+ATTR_HTML: :width 50%
+[[./filter_scatter.png]]
+
+* Fly 335
+Fly Num: fly335, Age: 5, Exp Time: 2025-09-16 13:47:00
+[[../Data/fly335/summary.png]]
+
+* Fly 336
+Fly Num: fly336, Age: 6, Exp Time: 2025-09-17 16:57:00
+[[../Data/fly336/summary.png]]
+
+* Fly 337
+Fly Num: fly337, Age: 5, Exp Time: 2025-09-22 15:53:00
+[[../Data/fly337/summary.png]]
+
+* Fly 338
+Fly Num: fly338, Age: 4, Exp Time: 2025-09-22 18:39:00
+[[../Data/fly338/summary.png]]
+
+* Fly 339
+Fly Num: fly339, Age: 6, Exp Time: 2025-10-06 18:14:00
+[[../Data/fly339/summary.png]]
+
+* Fly 341
+Fly Num: fly341, Age: 6, Exp Time: 2025-10-06 20:37:00
+[[../Data/fly341/summary.png]]
+
+* Fly 342
+Fly Num: fly342, Age: 4, Exp Time: 2025-10-07 17:35:00
+[[../Data/fly342/summary.png]]
+
+* Fly 344
+Fly Num: fly344, Age: 5, Exp Time: 2025-10-08 15:48:00
+[[../Data/fly344/summary.png]]
+
+* Fly 347
+Fly Num: fly347, Age: 4, Exp Time: 2025-10-17 15:19:00
+[[../Data/fly347/summary.png]]
+
+* Fly 348
+Fly Num: fly348, Age: 4, Exp Time: 2025-10-17 17:33:00
+[[../Data/fly348/summary.png]]
+
+* Background trial comparison
+** Fly 347
+Background distance: 1718.69
+
+[[../Data/fly347/summary_bg.png]]
+
+** Fly 348
+Background distance: 1255.39
+
+[[../Data/fly348/summary_bg.png]]
+
+
+* Trajectory smoothening
+** Bhandawat paper [[https://elifesciences.org/articles/11092#s4][link]]
+@article{jung2015odor,
+  title={Odor-identity dependent motor programs underlie behavioral responses to odors},
+  author={Jung, Seung-Hye and Hueston, Catherine and Bhandawat, Vikas},
+  journal={Elife},
+  volume={4},
+  pages={e11092},
+  year={2015},
+  publisher={eLife Sciences Publications, Ltd}
+}
+- The raw coordinates of the fly were smoothed using a sliding window which was 10 frames long (0.33 s).
+** Handler paper
+@article{handler2019distinct,
+  title={Distinct dopamine receptor pathways underlie the temporal sensitivity of associative learning},
+  author={Handler, Annie and Graham, Thomas GW and Cohn, Raphael and Morantte, Ianessa and Siliciano, Andrew F and Zeng, Jianzhi and Li, Yulong and Ruta, Vanessa},
+  journal={Cell},
+  volume={178},
+  number={1},
+  pages={60--75},
+  year={2019},
+  publisher={Elsevier}
+}
+- Upwind center-of-mass velocities were smoothed using a 15-frame moving average across each testing trial.
+** Savgol filter
+*** Fly 347
+**** Savgol filter - window length=11,31,51,101 , polynomial=3
+#+ATTR_HTML: :width 100%
+[[../Data/fly347/trial1_bg_4wins.png]]
+
+**** Moving average - window length=11,31,51,101
+#+ATTR_HTML: :width 100%
+[[../Data/fly347/trial1_bg_4wins_ma.png]]
+
+* Fly 350
+[[../Data/fly350/summary.png]]
+
+* Fly 351
+[[../Data/fly351/summary.png]]
+
+* Fly 355
+[[../Data/fly355/summary.png]]
+
+* Fly 356
+[[../Data/fly356/summary.png]]
+
+* Fictrac Drift
+#+ATTR_HTML: :width 50%
+[[../Data/fly357/fictracDrift.png]]
+
+Drift per sample ~ 4.67 \mu m
+
+* Fly 359
+[[../Data/fly359/summary.png]]
+
+* Fly 360
+[[../Data/fly360/summary.png]]
+
+* Fly 362
+[[../Data/fly362/summary.png]]
+
+* Fly 363
+[[../Data/fly363/summary.png]]
+
+* Fly 364
+[[../Data/fly364/summary.png]]

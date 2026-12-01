@@ -1,0 +1,6 @@
+* Harsh's code
+** Running order
+*** Libraries
+*** CLASS HMM_CONFIG_PROPERTIES
+*** CLASS CGStHMM
+*** 

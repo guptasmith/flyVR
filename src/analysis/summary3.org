@@ -1,0 +1,637 @@
+* Fly overview
+#+OPTIONS: toc:t num:nil
+An overview of all flies tested in this experiment.
+
+** Fly 362
+:PROPERTIES:
+:FlyNum:    fly362
+:Age:       5
+:ExpTime:   2025-11-04 14:07
+:END:
+
+Fly: *fly362*  
+Age: *5 days*  
+Experiment time: *2025-11-04 14:07*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly362/summary.png]]
+
+#+NAME: fly362-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | BEN2%x0.2-1 | -0.2584 | 0.9053 | -0.2339 |
+| 2 | AIR100%x0.2-1 | 0.0025 | 0.8736 | 0.0022 |
+| 3 | ACV40%x0.2-1 | 0.5164 | 0.8772 | 0.4530 |
+| 4 | ACV40%x0.2-1 | 0.5028 | 0.8185 | 0.4115 |
+| 5 | AIR100%x0.2-1 | 0.1393 | 0.7650 | 0.1065 |
+| 6 | BEN2%x0.2-1 | -0.3748 | 0.8716 | -0.3267 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly362/radial_displacement_violin.png]]
+
+** Fly 363
+:PROPERTIES:
+:FlyNum:    fly363
+:Age:       5
+:ExpTime:   2025-11-04 16:59
+:END:
+
+Fly: *fly363*  
+Age: *5 days*  
+Experiment time: *2025-11-04 16:59*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly363/summary.png]]
+
+#+NAME: fly363-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | AIR100%x0.2-1 | -0.1837 | 0.7789 | -0.1431 |
+| 2 | BEN2%x0.2-1 | -0.5292 | 0.9509 | -0.5032 |
+| 3 | ACV40%x0.2-1 | 0.7877 | 0.9542 | 0.7516 |
+| 4 | ACV40%x0.2-1 | 0.7827 | 0.9134 | 0.7149 |
+| 5 | BEN2%x0.2-1 | -0.3880 | 0.8989 | -0.3488 |
+| 6 | AIR100%x0.2-1 | 0.1383 | 0.7903 | 0.1093 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly363/radial_displacement_violin.png]]
+
+** Fly 364
+:PROPERTIES:
+:FlyNum:    fly364
+:Age:       4
+:ExpTime:   2025-11-05 14:33
+:END:
+
+Fly: *fly364*  
+Age: *4 days*  
+Experiment time: *2025-11-05 14:33*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly364/summary.png]]
+
+#+NAME: fly364-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | ACV40%x0.2-1 | 0.7199 | 0.9087 | 0.6542 |
+| 2 | AIR100%x0.2-1 | 0.1474 | 0.8373 | 0.1234 |
+| 3 | BEN2%x0.2-1 | -0.3988 | 0.8962 | -0.3574 |
+| 4 | BEN2%x0.2-1 | -0.4095 | 0.8791 | -0.3600 |
+| 5 | AIR100%x0.2-1 | 0.2572 | 0.8482 | 0.2181 |
+| 6 | ACV40%x0.2-1 | 0.6974 | 0.9863 | 0.6878 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly364/radial_displacement_violin.png]]
+
+** Fly 365
+:PROPERTIES:
+:FlyNum:    fly365
+:Age:       3
+:ExpTime:   2025-11-06 11:31
+:END:
+
+Fly: *fly365*  
+Age: *3 days*  
+Experiment time: *2025-11-06 11:31*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly365/summary.png]]
+
+#+NAME: fly365-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | ACV40%x0.2-1 | 0.4990 | 0.9866 | 0.4923 |
+| 2 | BEN2%x0.2-1 | -0.5231 | 0.9536 | -0.4988 |
+| 3 | AIR100%x0.2-1 | -0.2446 | 0.9503 | -0.2324 |
+| 4 | AIR100%x0.2-1 | 0.0757 | 0.8847 | 0.0670 |
+| 5 | BEN2%x0.2-1 | -0.5265 | 0.9365 | -0.4931 |
+| 6 | ACV40%x0.2-1 | 0.6937 | 0.9475 | 0.6573 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly365/radial_displacement_violin.png]]
+
+** Fly 366
+:PROPERTIES:
+:FlyNum:    fly366
+:Age:       3
+:ExpTime:   2025-11-06 14:48
+:END:
+
+Fly: *fly366*  
+Age: *3 days*  
+Experiment time: *2025-11-06 14:48*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly366/summary.png]]
+
+#+NAME: fly366-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | ACV40%x0.2-1 | 0.8473 | 0.9456 | 0.8013 |
+| 2 | AIR100%x0.2-1 | 0.4858 | 0.4383 | 0.2129 |
+| 3 | BEN2%x0.2-1 | -0.5132 | 0.9793 | -0.5025 |
+| 4 | BEN2%x0.2-1 | -0.4996 | 0.9262 | -0.4627 |
+| 5 | AIR100%x0.2-1 | -0.3370 | 0.8465 | -0.2853 |
+| 6 | ACV40%x0.2-1 | 0.7137 | 0.9819 | 0.7008 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly366/radial_displacement_violin.png]]
+
+** Fly 368
+:PROPERTIES:
+:FlyNum:    fly368
+:Age:       3
+:ExpTime:   2025-11-06 18:35
+:END:
+
+Fly: *fly368*  
+Age: *3 days*  
+Experiment time: *2025-11-06 18:35*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly368/summary.png]]
+
+#+NAME: fly368-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | AIR100%x0.2-1 | 0.2170 | 0.7859 | 0.1705 |
+| 2 | BEN2%x0.2-1 | -0.3594 | 0.9189 | -0.3303 |
+| 3 | ACV40%x0.2-1 | 0.7251 | 0.9345 | 0.6776 |
+| 4 | ACV40%x0.2-1 | 0.6557 | 0.9455 | 0.6200 |
+| 5 | BEN2%x0.2-1 | -0.4570 | 0.9002 | -0.4114 |
+| 6 | AIR100%x0.2-1 | 0.0134 | 0.7970 | 0.0107 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly368/radial_displacement_violin.png]]
+
+** Fly 370
+:PROPERTIES:
+:FlyNum:    fly370
+:Age:       4
+:ExpTime:   2025-11-10 10:21
+:END:
+
+Fly: *fly370*  
+Age: *4 days*  
+Experiment time: *2025-11-10 10:21*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly370/summary.png]]
+
+#+NAME: fly370-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | AIR100%x0.2-1 | 0.5183 | 0.7278 | 0.3772 |
+| 2 | BEN2%x0.2-1 | -0.4407 | 0.7139 | -0.3146 |
+| 3 | ACV40%x0.2-1 | 0.6688 | 0.6833 | 0.4570 |
+| 4 | ACV40%x0.2-1 | 0.7108 | 0.5962 | 0.4238 |
+| 5 | BEN2%x0.2-1 | -0.2656 | 0.4197 | -0.1115 |
+| 6 | AIR100%x0.2-1 | -0.1368 | 0.4330 | -0.0592 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly370/radial_displacement_violin.png]]
+
+** Fly 374
+:PROPERTIES:
+:FlyNum:    fly374
+:Age:       5
+:ExpTime:   2025-11-12 17:19
+:END:
+
+Fly: *fly374*  
+Age: *5 days*  
+Experiment time: *2025-11-12 17:19*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly374/summary.png]]
+
+#+NAME: fly374-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | ACV40%x0.2-1 | 0.5711 | 0.9262 | 0.5290 |
+| 2 | BEN2%x0.2-1 | -0.4662 | 0.9386 | -0.4376 |
+| 3 | AIR100%x0.2-1 | -0.3337 | 0.7919 | -0.2642 |
+| 4 | AIR100%x0.2-1 | -0.2805 | 0.7765 | -0.2178 |
+| 5 | BEN2%x0.2-1 | -0.5791 | 0.9663 | -0.5596 |
+| 6 | ACV40%x0.2-1 | 0.6792 | 0.9015 | 0.6123 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly374/radial_displacement_violin.png]]
+
+** Fly 375
+:PROPERTIES:
+:FlyNum:    fly375
+:Age:       3
+:ExpTime:   2025-11-13 12:28
+:END:
+
+Fly: *fly375*  
+Age: *3 days*  
+Experiment time: *2025-11-13 12:28*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly375/summary.png]]
+
+#+NAME: fly375-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | ACV40%x0.2-1 | 0.4243 | 0.9056 | 0.3842 |
+| 2 | BEN2%x0.2-1 | -0.3689 | 0.7899 | -0.2913 |
+| 3 | AIR100%x0.2-1 | 0.1295 | 0.3233 | 0.0419 |
+| 4 | AIR100%x0.2-1 | 0.1309 | 0.4230 | 0.0554 |
+| 5 | BEN2%x0.2-1 | -0.5579 | 0.8087 | -0.4512 |
+| 6 | ACV40%x0.2-1 | 0.6281 | 0.8377 | 0.5262 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly375/radial_displacement_violin.png]]
+
+** Fly 376
+:PROPERTIES:
+:FlyNum:    fly376
+:Age:       3
+:ExpTime:   2025-11-13 15:53
+:END:
+
+Fly: *fly376*  
+Age: *3 days*  
+Experiment time: *2025-11-13 15:53*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly376/summary.png]]
+
+#+NAME: fly376-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | ACV40%x0.2-1 | 0.5785 | 0.9679 | 0.5600 |
+| 2 | BEN2%x0.2-1 | -0.4691 | 0.9366 | -0.4393 |
+| 3 | AIR100%x0.2-1 | 0.1087 | 0.8843 | 0.0961 |
+| 4 | AIR100%x0.2-1 | -0.3915 | 0.4758 | -0.1863 |
+| 5 | BEN2%x0.2-1 | -0.6233 | 0.8384 | -0.5226 |
+| 6 | ACV40%x0.2-1 | 0.8275 | 0.9491 | 0.7854 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly376/radial_displacement_violin.png]]
+
+** Fly 377
+:PROPERTIES:
+:FlyNum:    fly377
+:Age:       4
+:ExpTime:   2025-11-14 14:18
+:END:
+
+Fly: *fly377*  
+Age: *4 days*  
+Experiment time: *2025-11-14 14:18*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly377/summary.png]]
+
+#+NAME: fly377-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | BEN2%x0.2-1 | -0.6104 | 0.8609 | -0.5255 |
+| 2 | ACV40%x0.2-1 | 0.7755 | 0.9759 | 0.7568 |
+| 3 | AIR100%x0.2-1 | 0.0269 | 0.8643 | 0.0233 |
+| 4 | AIR100%x0.2-1 | 0.3610 | 0.9109 | 0.3288 |
+| 5 | ACV40%x0.2-1 | 0.8225 | 0.9889 | 0.8134 |
+| 6 | BEN2%x0.2-1 | -0.5392 | 0.8566 | -0.4619 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly377/radial_displacement_violin.png]]
+
+** Fly 380
+:PROPERTIES:
+:FlyNum:    fly380
+:Age:       5
+:ExpTime:   2025-11-17 16:09
+:END:
+
+Fly: *fly380*  
+Age: *5 days*  
+Experiment time: *2025-11-17 16:09*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly380/summary.png]]
+
+#+NAME: fly380-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | BEN2%x0.2-1 | -0.3431 | 0.9119 | -0.3129 |
+| 2 | ACV40%x0.2-1 | 0.4124 | 0.9045 | 0.3730 |
+| 3 | AIR100%x0.2-1 | 0.0672 | 0.8853 | 0.0595 |
+| 4 | AIR100%x0.2-1 | 0.2379 | 0.8323 | 0.1980 |
+| 5 | ACV40%x0.2-1 | 0.3525 | 0.9482 | 0.3342 |
+| 6 | BEN2%x0.2-1 | -0.5199 | 0.9288 | -0.4828 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly380/radial_displacement_violin.png]]
+
+** Fly 381
+:PROPERTIES:
+:FlyNum:    fly381
+:Age:       4
+:ExpTime:   2025-11-19 12:56
+:END:
+
+Fly: *fly381*  
+Age: *4 days*  
+Experiment time: *2025-11-19 12:56*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly381/summary.png]]
+
+#+NAME: fly381-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor              | Path Straightness | Active Fraction | Preference Index |
+|-------+-------------------+-------------------+-----------------+------------------|
+| 1 | BEN2%x0.2-1 | -0.5855 | 0.9602 | -0.5622 |
+| 2 | AIR100%x0.2-1 | -0.5708 | 0.9429 | -0.5382 |
+| 3 | ACV140%x0.2-1 | 0.7633 | 0.9762 | 0.7451 |
+| 4 | ACV140%x0.2-1 | 0.8356 | 0.9652 | 0.8065 |
+| 5 | AIR100%x0.2-1 | -0.2482 | 0.5992 | -0.1487 |
+| 6 | BEN2%x0.2-1 | -0.4961 | 0.9285 | -0.4606 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly381/radial_displacement_violin.png]]
+
+** Fly 383
+:PROPERTIES:
+:FlyNum:    fly383
+:Age:       5
+:ExpTime:   2025-11-20 12:42
+:END:
+
+Fly: *fly383*  
+Age: *5 days*  
+Experiment time: *2025-11-20 12:42*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly383/summary.png]]
+
+#+NAME: fly383-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor              | Path Straightness | Active Fraction | Preference Index |
+|-------+-------------------+-------------------+-----------------+------------------|
+| 1 | ACV140%x0.2-1 | 0.5525 | 0.8925 | 0.4931 |
+| 2 | BEN2%x0.2-1 | -0.4893 | 0.8041 | -0.3934 |
+| 3 | AIR100%x0.2-1 | 0.1541 | 0.7033 | 0.1084 |
+| 4 | AIR100%x0.2-1 | 0.1099 | 0.6190 | 0.0680 |
+| 5 | BEN2%x0.2-1 | -0.4954 | 0.7891 | -0.3909 |
+| 6 | ACV140%x0.2-1 | 0.7178 | 0.8457 | 0.6070 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly383/radial_displacement_violin.png]]
+
+** Fly 384
+:PROPERTIES:
+:FlyNum:    fly384
+:Age:       5
+:ExpTime:   2025-11-20 15:30
+:END:
+
+Fly: *fly384*  
+Age: *5 days*  
+Experiment time: *2025-11-20 15:30*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly384/summary.png]]
+
+#+NAME: fly384-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor              | Path Straightness | Active Fraction | Preference Index |
+|-------+-------------------+-------------------+-----------------+------------------|
+| 1 | AIR100%x0.2-1 | 0.3641 | 0.7019 | 0.2556 |
+| 2 | BEN2%x0.2-1 | -0.4085 | 0.9182 | -0.3751 |
+| 3 | ACV140%x0.2-1 | 0.6157 | 0.9392 | 0.5783 |
+| 4 | ACV140%x0.2-1 | 0.5218 | 0.9228 | 0.4815 |
+| 5 | BEN2%x0.2-1 | -0.4357 | 0.7784 | -0.3392 |
+| 6 | AIR100%x0.2-1 | -0.0072 | 0.7105 | -0.0051 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly384/radial_displacement_violin.png]]
+
+** Fly 390
+:PROPERTIES:
+:FlyNum: fly390
+:Age: 4
+:ExpTime: 2025-12-08 16:31
+:END:
+
+Fly: *fly390*
+Age: *4 days*
+Experiment time: *2025-12-08 16:31*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly390/summary.png]]
+
+#+NAME: fly390-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | ACV40%x0.2-1 | 0.7921 | 0.9936 | 0.7871 |
+| 2 | AIR100%x0.2-1 | -0.0842 | 0.9203 | -0.0775 |
+| 3 | BEN2%x0.2-1 | -0.5967 | 0.9806 | -0.5851 |
+| 4 | BEN2%x0.2-1 | -0.4070 | 0.9362 | -0.3811 |
+| 5 | AIR100%x0.2-1 | -0.4010 | 0.8749 | -0.3508 |
+| 6 | ACV40%x0.2-1 | 0.7937 | 0.9692 | 0.7692 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly390/radial_displacement_violin.png]]
+
+** Fly 396
+:PROPERTIES:
+:FlyNum: fly396
+:Age: 5
+:ExpTime: 2025-12-15 15:32
+:END:
+
+Fly: *fly396*
+Age: *5 days*
+Experiment time: *2025-12-15 15:32*
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly396/summary.png]]
+
+#+NAME: fly396-preference-index
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Trial | Odor            | Path Straightness | Active Fraction | Preference Index |
+|-------+-----------------+-------------------+-----------------+------------------|
+| 1 | AIR100%0.2-1 | 0.2223 | 0.7993 | 0.1777 |
+| 2 | ACV40%x0.2-1 | 0.5086 | 0.9419 | 0.4791 |
+| 3 | BEN2%x0.2-1 | -0.4054 | 0.9486 | -0.3845 |
+| 4 | BEN2%x0.2-1 | -0.4837 | 0.8091 | -0.3914 |
+| 5 | ACV40%x0.2-1 | 0.7254 | 0.9609 | 0.6970 |
+| 6 | AIR100%0.2-1 | -0.1162 | 0.8326 | -0.0968 |
+
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly396/radial_displacement_violin.png]]
+
+** Fly 399
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly399/summary.png]]
+
+** Fly 401
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly401/summary.png]]
+
+** Fly 402
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly402/summary.png]]
+
+** Fly 405
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly405/summary.png]]
+
+** Fly 407
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly407/summary.png]]
+
+** Fly 408
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly408/summary.png]]
+
+** Fly 412
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly412/summary.png]]
+
+** Fly 426
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly426/summary.png]]
+
+** All flies
+#+ATTR_HTML: :width 60%
+[[./figs/all_flies_radial_displacement_violin.png]]
+#+ATTR_HTML: :width 60%
+[[./figs/all_flies_preference_index_violin.png]]
+#+ATTR_HTML: :width 60%
+[[./figs/violin_path_straightness_all_flies.png]]
+#+ATTR_HTML: :width 60%
+[[./figs/violin_active_fraction_all_flies.png]]
+
+* Data Analysis
+** Preference index calculation for fly 377
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly377/summary.png]]
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly377/radial_displacement_violin.png]]
+#+ATTR_HTML: :width 60%
+[[./figs/fly377_trial5_speed_histogram.png]]
+
+*** Valve scoring methods
+#+ATTR_HTML: :width 30%
+[[./figs/scoring1.png]]
+#+ATTR_HTML: :width 30%
+[[./figs/scoring1.png]]
+		 
+*** Velocity below threshold
+**** Include frames with velocity below the threshold and give it a score 0
+| Speed threshold (mm/s) | Score +-0.5 | Score 1    |
+| ---------------------: | ---------:  | ---------: |
+| **0.5**                | **0.6935**  | **0.8191** |
+| **1**                  | **0.6879**  | **0.8114** |
+| **3**                  | **0.6626**  | **0.7795** |
+| **5**                  | **0.6284**  | **0.7379** |
+**** Exclude frames with velocity below the threshold altogether
+| Speed threshold (mm/s) | Score +-0.5 | Score 1    |
+| ---------------------: | ---------:  | ---------: |
+| **0.5**                | **0.7231**  | **0.8541** |
+| **1**                  | **0.7329**  | **0.8645** |
+| **3**                  | **0.7707**  | **0.9067** |
+| **5**                  | **0.7941**  | **0.9326** |
+**** Excluding inactivity period (less than 1mm/s for 2s or more)
+| Speed threshold (mm/s) | Score +-0.5 | Score 1    |
+| ---------------------: | ---------:  | ---------: |
+| Exclding inactivity    | **0.7090**  | **0.8402** |
+**** Moving window of 5 seconds, Include frames with velocity below the threshold and give it a score 0
+| Speed threshold (mm/s) | Score +-0.5 | Score 0    |
+| ---------------------: | ---------:  | ---------: |
+| **0.5**                | **0.4153**  | **0.6052** |
+| **1**                  | **0.3941**  | **0.5681** |
+| **3**                  | **0.3522**  | **0.4963** |
+| **5**                  | **0.2851**  | **0.3941** |
+**** Moving window of 5 seconds, Exclude frames with velocity below the threshold altogether
+| Speed threshold (mm/s) | Score +-0.5 | Score 0    |
+| ---------------------: | ---------:  | ---------: |
+| **0.5**                | **0.5927**  | **0.8637** |
+| **1**                  | **0.6114**  | **0.8813** |
+| **3**                  | **0.6760**  | **0.9526** |
+| **5**                  | **0.7065**  | **0.9768** |
+*** (Path straightness) x (Active fraction)
+**** Inactivity calculated as speed < 1mm/s for time > 2s
+#+ATTR_HTML: :width 60%
+[[../behavioral_data/fly390/summary.png]]
+
+#+ATTR_HTML: :width 60%
+[[./figs/fly390_all_trials_speed_inactive.png]]
+
+#+ATTR_LATEX: :align ccccc
+#+ATTR_HTML: :style margin-left:auto;margin-right:auto;
+| Run | r_start (mm) | r_end (mm) | Displacement (mm) | Distance (mm) | Path Straightness |
+| --: | -----------: | ---------: | ----------------: | ------------: | ----------------: |
+|   1 |       250.57 |       4.23 |            246.34 |        392.10 |             0.628 |
+|   2 |       250.00 |       4.62 |            245.38 |        271.83 |             0.903 |
+|   3 |       248.77 |       3.77 |            245.00 |        257.54 |             0.951 |
+|   4 |       248.93 |       5.32 |            243.61 |        293.46 |             0.830 |
+|   5 |       251.61 |       3.89 |            247.71 |        359.76 |             0.689 |
+|   6 |       249.27 |       5.49 |            243.78 |        286.37 |             0.851 |
+|   7 |       251.51 |       4.00 |            247.51 |        304.91 |             0.812 |
+|   8 |       251.22 |       3.86 |            247.36 |        296.40 |             0.835 |
+|   9 |       251.60 |       4.71 |            246.89 |        337.42 |             0.732 |
+|  10 |       249.03 |       4.69 |            244.34 |        286.52 |             0.853 |
+|  11 |       251.51 |       5.61 |            245.89 |        299.34 |             0.821 |
+|  12 |       250.02 |     151.63 |             98.39 |        152.07 |             0.647 |
+
+* Population trajectory
+#+ATTR_HTML: :width 60%
+[[./figs/trajectory_vertical_stitch.png]]
+
+* Open outline
+* Outline
+** Lit review
+*** Nagel paper on showing attractive behavior in real setup
+*** Ruta paper showing attraction needs edge detection
+*** Silk worm paper showing multi-modal stimuli needed for attraction
+** Setup details
+*** Components - MFC, odor manifold, valve manifold, floating ball, odor nozzles, camera, tethering apparatus
+*** Pictures of the setup
+*** Schematic of the setup describing all the components
+*** Fictrac explaination
+*** Arena design - Odor source placement and stimulus flow directions
+*** Valve choice
+*** MFC flow rate setup
+*** Code architecture - real time virtual reality
+** Experimental protocol
+*** Fly preparation, Trial length, order of odors, gaps in between
+*** Show example trial run for attractive, aversive, and neutral odor
+** Harsh's HMM model and results
+*** How transition probabilities change with odors
+*** Plots showing different velocity and heading distributions for different hidden states
