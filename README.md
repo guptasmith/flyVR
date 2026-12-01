@@ -1,4 +1,4 @@
-# Circular-Gaussian & Skew-t Hidden Markov Model (CGStHMM) for Drosophila Olfactory Navigation in VR
+# Navigational Strategies of Drosophila Melanogaster in a Virtual Olfactory Environment
 
 This repository contains the thesis document, behavioral data, analysis scripts, notebooks, and figures for **Smith Gupta (18218268)** on modeling *Drosophila* olfactory navigation in a circular virtual reality (VR) arena using a Circular-Gaussian & Skew-t Hidden Markov Model (CGStHMM).
 
